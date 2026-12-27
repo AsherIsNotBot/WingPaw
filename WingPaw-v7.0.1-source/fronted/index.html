@@ -1,0 +1,1973 @@
+<!doctype html>
+<html lang="zh-CN" data-side="a">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>WingPaw · 狗头军师</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%231F293D'/%3E%3Cg fill='white'%3E%3Cellipse cx='8' cy='14' rx='2.4' ry='3'/%3E%3Cellipse cx='13' cy='9' rx='2.4' ry='3'/%3E%3Cellipse cx='19' cy='9' rx='2.4' ry='3'/%3E%3Cellipse cx='24' cy='14' rx='2.4' ry='3'/%3E%3Cpath d='M16 14C12 14 6 22 10 24Q12 26 16 24Q20 26 22 24C26 22 20 14 16 14Z'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+    <symbol id="paw" viewBox="0 0 32 32">
+      <g fill="currentColor" stroke="none">
+        <ellipse cx="5.1" cy="14.3" rx="3" ry="4.2" transform="rotate(-26 5 14)"/>
+        <ellipse cx="12.1" cy="8.1" rx="3.2" ry="4.5" transform="rotate(-12 12 8)"/>
+        <ellipse cx="20.4" cy="8.1" rx="3.2" ry="4.5" transform="rotate(12 20 8)"/>
+        <ellipse cx="27" cy="14.3" rx="3" ry="4.2" transform="rotate(26 27 14)"/>
+        <path d="M16 14c-3.5 0-5.6 3.4-8.1 6.8-3 4.4.2 8.5 4.5 7.1q3.6-1.3 7.2 0c4.4 1.4 7.5-2.7 4.5-7.1C21.6 17.4 19.5 14 16 14Z"/>
+      </g>
+    </symbol>
+    <symbol id="folder" viewBox="0 0 24 24"><path d="M3 18V5a1.5 1.5 0 0 1 1.5-1.5H9l2.7 3h7.8A1.5 1.5 0 0 1 21 8v1"/><path d="M3.5 20a1.5 1.5 0 0 1-1.4-2L4 11.4A1.9 1.9 0 0 1 5.9 10H21a1 1 0 0 1 1 1.3l-2.1 7.3A2 2 0 0 1 18 20Z" fill="currentColor" fill-opacity=".09"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M20 17.5H6.5a2.5 2.5 0 1 0 0 5H20v-20H6.5A2.5 2.5 0 0 0 4 5v15" transform="translate(0 -.5)"/><path d="M10 2v9l2.6-1.7L15 11V2" fill="currentColor" fill-opacity=".12"/></symbol>
+    <symbol id="messages" viewBox="0 0 24 24"><path d="M16.5 10.5a4 4 0 0 1-4 4H8L3 18v-4a4 4 0 0 1-1.3-3V7a4 4 0 0 1 4-4h6.8a4 4 0 0 1 4 4Z" fill="currentColor" fill-opacity=".08"/><path d="M18.5 9c2 0 3.5 1.5 3.5 3.5V16a4 4 0 0 1-1.1 2.6V22l-4-3h-4a3.5 3.5 0 0 1-3.3-2.3M6.5 8.7h5.2"/></symbol>
+    <symbol id="page-icon" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7l-5-5Z"/><path d="M14 2v6h6M8 12h8M8 16h5"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><path d="M12 6.5V12l3.4 2.2"/></symbol>
+    <symbol id="upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M3 14v5a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5"/></symbol>
+    <symbol id="card" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><circle cx="8.3" cy="10" r="2.1"/><path d="M5.2 16a3.4 3.4 0 0 1 6.2 0M15 10h4m-4 4h3"/></symbol>
+    <symbol id="scan" viewBox="0 0 24 24"><path d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v3m0 8v3a2 2 0 0 1-2 2h-3m-8 0H5a2 2 0 0 1-2-2v-3M7 8.5h10M7 12h10M7 15.5h6"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 1 1 10 0v3m-5 5v2"/></symbol>
+    <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2c2 2 6 3.3 9 4v5c0 5-3.5 9-9 11-5.5-2-9-6-9-11V6c3-.7 7-2 9-4Z"/><path d="m8.5 11.8 2.4 2.4 4.7-4.7"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="refresh" viewBox="0 0 24 24"><path d="M3 10a9 9 0 0 1 16-4l2 3m0-6v6h-6m6 5a9 9 0 0 1-16 4l-2-3m0 6v-6h6"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M21.5 11.5a9.3 9.3 0 0 1-9.5 9 10 10 0 0 1-4.4-1l-5 1.3 1.4-4.6a9.1 9.1 0 0 1-1.5-4.7 9.3 9.3 0 0 1 9.5-9 9.3 9.3 0 0 1 9.5 9Z"/><path stroke-width="2.6" d="M8 11.5h.01m3.99 0h.01m3.99 0h.01"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19.5 6.5"/></symbol>
+    <symbol id="done" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><path d="m7.8 12.1 3 3 5.6-6"/></symbol>
+    <symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V4a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 4v2M5.2 6l1 13.4A1.8 1.8 0 0 0 8 21h8a1.8 1.8 0 0 0 1.8-1.6l1-13.4M10 10v7m4-7v7"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4m8-4v4M7 14h2m3 0h2m-7 3h2"/></symbol>
+    <symbol id="food" viewBox="0 0 24 24"><path d="M4 3v5a3.4 3.4 0 1 0 6.8 0V3M7.4 3v18M19.5 21V3c-3 0-5 4.5-5 10.5h5"/></symbol>
+    <symbol id="wallet" viewBox="0 0 24 24"><path d="M19 8V6a2 2 0 0 0-2-2H6a3 3 0 0 0 0 6h14.5v10H6a3 3 0 0 1-3-3V7M21 13.5h-4a1.5 1.5 0 0 0 0 3h4Z"/></symbol>
+    <symbol id="volume" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3Zm13 0a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M16 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="alert" viewBox="0 0 24 24"><path d="M10.2 4.3a2 2 0 0 1 3.6 0l8 14.1a1.9 1.9 0 0 1-1.7 2.8H3.9a1.9 1.9 0 0 1-1.7-2.8ZM12 9v5m0 3v.1"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m6 4 14 8-14 8Z" fill="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="loading" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9"/></symbol>
+    <symbol id="gear" viewBox="0 0 24 24"><path d="M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4Z"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.2a1.6 1.6 0 0 0-1-1.4 1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.2a1.6 1.6 0 0 0 1.4-1 1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.2a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.2a1.6 1.6 0 0 0-1.4 1Z"/></symbol>
+    <symbol id="image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8.5" cy="9.5" r="1.8"/><path d="m21 16-4.5-4.5L7 21"/></symbol>
+    <symbol id="cup" viewBox="0 0 24 24"><path d="M3 8h14v5a7 7 0 0 1-14 0ZM17 9h1.5a3 3 0 0 1 0 6h-1.7M3 21h16M7 5V3m4 2V3"/></symbol>
+    <symbol id="play-pad" viewBox="0 0 24 24"><path d="M7 5h10c2 0 3.2 2 3.6 4l1.5 8c.5 3-2.3 4-4 2L15 16H9l-3.1 3c-1.7 2-4.5 1-4-2l1.5-8C3.8 7 5 5 7 5Z"/><path d="M5.8 10.6h4M7.8 8.6v4m7.1-1h.1m2.8-2h.1" stroke-width="2"/></symbol>
+    <symbol id="bag" viewBox="0 0 24 24"><path d="M5 7h14l1.3 13a1.2 1.2 0 0 1-1.2 1.4H4.9A1.2 1.2 0 0 1 3.7 20Z"/><path d="M8.6 10V5.5a3.4 3.4 0 1 1 6.8 0V10"/></symbol>
+    <symbol id="prefs-icon" viewBox="0 0 24 24"><path d="M3 6h3m5 0h10M3 12h10m5 0h3M3 18h3m5 0h10"/><circle cx="8.5" cy="6" r="2.5"/><circle cx="15.5" cy="12" r="2.5"/><circle cx="8.5" cy="18" r="2.5"/></symbol>
+    <symbol id="empty-book" viewBox="0 0 148 106">
+      <ellipse cx="75" cy="94" rx="54" ry="5.5" fill="#F2EDDF"/>
+      <g stroke-linejoin="round" stroke-linecap="round">
+        <g stroke="#CEC4AF" stroke-width="1.8">
+          <path d="m103 22 17 67H91Z" fill="#E9DDC5"/>
+          <path d="M45 18h53q7 0 6 8L92 86q-1 5-6 5H29q-5 0-4-6l12-60q1-7 8-7Z" fill="#FFFCF6"/>
+          <path d="M35 36h67l2-11q1-7-6-7H45q-6 0-8 7Z" fill="#34405A" stroke="#34405A"/>
+          <path d="m54 12-2 12m39-12-2 12" stroke="#93846A" stroke-width="5"/>
+          <path d="m53 12-2 11m39-11-2 11" stroke="#F0DDAC" stroke-width="2"/>
+          <path d="M40 49h11m26 0h10M38 62h7m-9 12h9m30 0h8" stroke="#E2D9C7" stroke-width="4"/>
+        </g>
+        <use href="#paw" x="47" y="44" width="31" height="31" color="#E9995B" transform="rotate(-13,62,59)"/>
+        <g transform="rotate(10,98,77)">
+          <path d="M84 59h30a4 4 0 0 1 4 4v27H80V63q0-4 4-4Z" fill="#D9EDA6" stroke="#9BB66D" stroke-width="1.5"/>
+          <path d="M81 62l18 14 18-14m-36 27 13-16m23 16-13-16" fill="none" stroke="#95B65D" stroke-width="1.6"/>
+        </g>
+        <path d="M16 35q0 8 7 8-7 0-7 8 0-8-7-8 7 0 7-8M123 21q0 10 9 10-9 0-9 10 0-10-9-10 9 0 9-10" fill="#F1B56D" stroke="#F1B56D" stroke-width="2"/>
+      </g>
+    </symbol>
+  </svg>
+
+<header class="topbar">
+  <h1><img width="48" src="assets/brand.png" alt="" onerror="this.hidden=true"><span>狗头军师 <small>v7.0.1</small><em>PAWPLOMACY</em></span></h1>
+  <div class="capsule"><b id="role"></b><span id="health" role="status"></span></div>
+  <nav><button id="imports" class="btn outline" data-act="imports">＋ 导入记录</button>
+  <button id="invite" class="btn primary" data-act="invite">邀请 TA</button>
+        <button type="button" class="icon-button" id="openSettings" data-act="settings" aria-label="模型接口设置"><svg class="icon" aria-hidden="true"><use href="#gear"/></svg></button>
+</nav></header>
+<main class="desk">
+    <div class="network-error" id="network" role="alert" hidden>
+      <span></span><button type="button" class="btn outline small" id="reconnect">重新连接</button>
+    </div>
+<div class="column">
+    <section class="panel memory" id="memory" aria-labelledby="memoryTitle">
+      <div class="panel-head">
+        <h2 id="memoryTitle"><svg class="icon" aria-hidden="true"><use href="#book"/></svg>长期记忆 · 伏笔<span id="memoryCount" class="count" hidden></span></h2>
+        <div id="filterSlot"></div>
+      </div>
+      <div id="reminders"></div>
+      <div class="feedback" role="status"></div>
+    </section>
+    <section class="panel preferences" id="preferences" aria-labelledby="prefTitle">
+      <div class="panel-head">
+        <h2 id="prefTitle"><svg class="icon" aria-hidden="true"><use href="#prefs-icon"/></svg>我的偏好</h2>
+        <button type="button" class="link edit" data-act="card"><svg class="icon" aria-hidden="true"><use href="#lock"/></svg>编辑</button>
+      </div>
+      <div id="profile"></div>
+      <button class="link" id="legacyButton" type="button" data-act="legacy" hidden>检查旧版 B 卡</button>
+      <div class="feedback" role="status"></div>
+    </section>
+</div><div class="column">
+<section class="panel" id="care"><div><h2><svg class="icon"><use href="#chat"/></svg>到期关怀</h2><p id="topic"></p></div>
+<div class="careButtons"><button class="btn outline" data-act="topic" id="nextTopic">换个话题</button><button class="btn primary" data-act="copyTopic">复制思路</button></div><div class="feedback" role="status"></div></section>
+    <section class="panel negotiation" id="negotiation" aria-labelledby="talkTitle">
+      <div class="panel-head">
+        <h2 id="talkTitle"><svg class="icon" aria-hidden="true"><use href="#messages"/></svg>双 AI 隔离谈判</h2>
+        <button type="button" id="negotiate" data-act="negotiate" class="btn primary" aria-describedby="roomLine" disabled>开始谈判</button>
+      </div>
+          <div class="nego-flow" id="negoFlow">
+            <div class="nego-bubbles-preview" aria-hidden="true">
+              <div class="mini-bubble">
+                <span class="mini-bubble-icon">···</span>
+                <div class="mini-bubble-lines">
+                  <span class="mini-line"></span>
+                  <span class="mini-line short"></span>
+                </div>
+              </div>
+              <div class="mini-bubble is-b">
+                <span class="mini-bubble-icon">○</span>
+                <div class="mini-bubble-lines">
+                  <span class="mini-line"></span>
+                  <span class="mini-line short"></span>
+                </div>
+              </div>
+            </div>
+
+            <svg class="flow-connector" width="38" height="44" viewBox="0 0 38 44" fill="none">
+              <path d="M2 10H14C19 10 21 22 26 22H36" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M2 34H14C19 34 21 22 26 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+
+            <div class="flow-stage-row">
+              <span class="stage-pill is-referee" id="stageReferee">裁判介入</span>
+              <span class="stage-line"></span>
+              <span class="stage-pill is-pass" id="stageCompliance">双方合规通过</span>
+              <div class="stage-tail" aria-hidden="true">
+                <span class="stage-tail-dash"></span>
+                <span class="stage-tail-dot"></span>
+              </div>
+            </div>
+          </div>
+
+<div id="roomLine" role="status"></div>
+      <div class="negotiate-bar" hidden>
+        <details id="activities"><summary>活动偏好</summary><fieldset class="venue-categories">
+          <legend class="sr-only">约会活动，可多选</legend>
+          <div class="checks">
+            <label><input type="checkbox" name="vc" value="吃"><svg class="icon" aria-hidden="true"><use href="#food"/></svg>吃饭</label>
+            <label><input type="checkbox" name="vc" value="喝"><svg class="icon" aria-hidden="true"><use href="#cup"/></svg>饮品</label>
+            <label><input type="checkbox" name="vc" value="玩"><svg class="icon" aria-hidden="true"><use href="#play-pad"/></svg>游玩</label>
+            <label><input type="checkbox" name="vc" value="逛"><svg class="icon" aria-hidden="true"><use href="#bag"/></svg>闲逛</label>
+          </div>
+          <input id="venueCustom" type="text" aria-label="其他活动，用顿号分隔" placeholder="其他活动，如看展、运动" autocomplete="off">
+        </fieldset></details>
+      </div>
+      <div class="feedback" role="status"></div>
+      <div id="talk"></div>
+    </section>
+    <section hidden class="panel proposal" id="proposal" tabindex="-1" aria-labelledby="planTitle">
+      <div class="panel-head">
+        <h2 id="planTitle"><svg class="icon" aria-hidden="true"><use href="#page-icon"/></svg>约会折中方案书</h2>
+        <span id="planState"></span>
+      </div>
+      <div id="plan"></div>
+      <div class="feedback" role="status"></div>
+    </section>
+</div><aside class="column">
+<section class="panel privacyCard"><svg class="icon"><use href="#shield"/></svg><h2>双方底牌分别管理</h2><p>协商只交换必要信息</p><small>在线模式会将相关内容发送至所配置的模型服务。</small></section>
+<section class="panel dogCard"><span id="tip"></span>
+  <button id="mascot" type="button" class="goujun-mascot advisor state-idle" aria-label="和柴犬军师打招呼">
+    <span id="greeting" role="status" aria-live="polite"></span>
+<img src="assets/mascot.png" alt="" onload="this.parentNode.classList.add('loaded')" onerror="this.hidden=true">
+              <svg class="goujun-svg" viewBox="28 14 454 480" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <defs>
+              <!-- 暖橙金柴犬毛色渐变 -->
+              <linearGradient id="furGold" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#F3AA59" />
+                <stop offset="65%" stop-color="#E79644" />
+                <stop offset="100%" stop-color="#D98334" />
+              </linearGradient>
+
+              <!-- 奶油白面颊渐变 -->
+              <linearGradient id="creamFur" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#FFFBF1" />
+                <stop offset="80%" stop-color="#FAF1DE" />
+                <stop offset="100%" stop-color="#EFE2C9" />
+              </linearGradient>
+
+              <!-- 深藏青军师外套渐变 -->
+              <linearGradient id="navyCoat" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#35405C" />
+                <stop offset="100%" stop-color="#22293D" />
+              </linearGradient>
+
+              <!-- 墨镜深棕半透明镜片 -->
+              <linearGradient id="lensGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+                <stop offset="0%" stop-color="#2F1C10" stop-opacity="0.93" />
+                <stop offset="55%" stop-color="#4B301E" stop-opacity="0.88" />
+                <stop offset="100%" stop-color="#6B472E" stop-opacity="0.84" />
+              </linearGradient>
+
+              <!-- 金属暖金镜框渐变 -->
+              <linearGradient id="goldRim" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F7DC84" />
+                <stop offset="50%" stop-color="#D9A741" />
+                <stop offset="100%" stop-color="#B98427" />
+              </linearGradient>
+
+              <!-- 绿羽毛渐变 -->
+              <linearGradient id="featherGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#589E31" />
+                <stop offset="55%" stop-color="#7BC043" />
+                <stop offset="100%" stop-color="#9CD65C" />
+              </linearGradient>
+
+              <!-- 镜片扫光渐变 -->
+              <linearGradient id="glintGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+                <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55" />
+                <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+              </linearGradient>
+
+              <!-- 左右镜片裁剪区（用于反光条与扫光） -->
+              <clipPath id="leftLensClip">
+                <circle cx="204" cy="212" r="46" />
+              </clipPath>
+              <clipPath id="rightLensClip">
+                <circle cx="316" cy="212" r="46" />
+              </clipPath>
+            <pattern id="tweed" width="28" height="28" patternUnits="userSpaceOnUse">
+                <path fill="#b47a48" d="M0 0h28v28H0z"/>
+                <path fill="#925436" d="M4 0h9v28H4zM0 4h28v9H0z"/>
+                <path stroke="#ebbf87" stroke-width="2" d="M0 19h28M19 0v28"/>
+                <path fill="#603e2c" d="M4 4h9v9H4z"/>
+              </pattern>
+            </defs>
+
+            <!-- 1. 地面柔和阴影 -->
+            <ellipse class="mascot-shadow" cx="260" cy="468" rx="116" ry="15" fill="#E5DEC9" opacity="0.72" />
+
+            <!-- 整体呼吸/弹跳根节点 -->
+            <g class="mascot-body-root">
+
+              <!-- 2. 卷翘毛绒柴犬尾巴（右侧身后） -->
+              <g class="mascot-tail">
+                <path d="M334 398 C374 402, 402 372, 392 338 C384 314, 354 310, 342 328 C334 340, 344 358, 358 355 C366 353, 368 343, 362 339"
+                      fill="url(#furGold)" stroke="#4A3222" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+                <!-- 尾巴奶油白尖端高光 -->
+                <path d="M372 324 C384 328, 390 342, 384 356 C377 368, 364 373, 352 368 C362 362, 369 351, 365 340 C362 332, 366 325, 372 324 Z"
+                      fill="#FDF5E4" />
+              </g>
+
+              <!-- 3. 短萌双腿与圆润白爪 -->
+              <g class="mascot-legs">
+                <!-- 左腿（画面左侧） -->
+                <path d="M188 386 L192 438 C192 454, 180 462, 200 464 L234 464 C248 464, 248 444, 244 434 L244 392 Z"
+                      fill="url(#furGold)" stroke="#4A3222" stroke-width="4.5" stroke-linejoin="round" />
+                <!-- 左白爪 -->
+                <path d="M185 446 C183 458, 192 465, 214 465 C236 465, 246 458, 244 446 C236 438, 193 438, 185 446 Z"
+                      fill="#FBF3E0" stroke="#4A3222" stroke-width="4.5" stroke-linejoin="round" />
+                <path d="M204 453 L204 463 M224 453 L224 463" stroke="#4A3222" stroke-width="3.5" stroke-linecap="round" />
+
+                <!-- 右腿（画面右侧） -->
+                <path d="M276 392 L276 434 C272 444, 272 464, 286 464 L320 464 C340 462, 328 454, 328 438 L332 386 Z"
+                      fill="url(#furGold)" stroke="#4A3222" stroke-width="4.5" stroke-linejoin="round" />
+                <!-- 右白爪 -->
+                <path d="M276 446 C274 458, 284 465, 306 465 C328 465, 337 458, 335 446 C327 438, 284 438, 276 446 Z"
+                      fill="#FBF3E0" stroke="#4A3222" stroke-width="4.5" stroke-linejoin="round" />
+                <path d="M296 453 L296 463 M316 453 L316 463" stroke="#4A3222" stroke-width="3.5" stroke-linecap="round" />
+
+                <!-- 肚子底部一点浅色毛 -->
+                <path d="M242 400 Q260 410 278 400" fill="none" stroke="#4A3222" stroke-width="4.5" stroke-linecap="round" />
+              </g>
+
+              <!-- 4. 举起挥手的左臂与粉嫩肉垫（画面右侧） -->
+              <g class="mascot-paw-wave">
+                <!-- 藏青色袖子 -->
+                <path d="M332 316 C354 312, 376 296, 390 276 L414 298 C396 328, 368 346, 338 348 Z"
+                      fill="url(#navyCoat)" stroke="#4A3222" stroke-width="4.5" stroke-linejoin="round" />
+                <!-- 袖口荧光绿条纹 -->
+                <path d="M384 282 L408 303" stroke="#C8DF52" stroke-width="5.5" stroke-linecap="round" />
+                <!-- 奶油白小爪掌 -->
+                <ellipse cx="410" cy="272" rx="26" ry="24" transform="rotate(-18 410 272)"
+                         fill="#FBF3E0" stroke="#4A3222" stroke-width="4.5" />
+                <!-- 粉红中央主肉垫 -->
+                <path d="M401 278 C401 269, 417 268, 419 277 C421 285, 414 289, 409 288 C404 289, 401 284, 401 278 Z"
+                      fill="#F2A2A2" stroke="#4A3222" stroke-width="2.2" />
+                <!-- 4 颗小粉红脚趾肉垫 -->
+                <ellipse cx="394" cy="264" rx="4.2" ry="5.5" transform="rotate(-25 394 264)" fill="#F2A2A2" stroke="#4A3222" stroke-width="2" />
+                <ellipse cx="404" cy="257" rx="4.2" ry="5.6" transform="rotate(-8 404 257)" fill="#F2A2A2" stroke="#4A3222" stroke-width="2" />
+                <ellipse cx="416" cy="258" rx="4.2" ry="5.6" transform="rotate(10 416 258)" fill="#F2A2A2" stroke="#4A3222" stroke-width="2" />
+                <ellipse cx="425" cy="266" rx="4.0" ry="5.2" transform="rotate(26 425 266)" fill="#F2A2A2" stroke="#4A3222" stroke-width="2" />
+              </g>
+
+              <!-- 5. 深藏青军师外套主体 -->
+              <g class="mascot-coat">
+                <!-- 外套主轮廓（下摆中间小开叉） -->
+                <path d="M180 310 C172 344, 170 376, 176 398 C202 406, 232 408, 254 405 L254 388 L266 405 C292 408, 326 404, 350 396 C355 372, 352 338, 342 308 Z"
+                      fill="url(#navyCoat)" stroke="#4A3222" stroke-width="4.5" stroke-linejoin="round" />
+
+                <!-- 中央门襟与荧光绿镶边 -->
+                <path d="M254 334 L254 404" stroke="#C8DF52" stroke-width="5" stroke-linecap="round" />
+                <path d="M254 334 L254 404" stroke="#4A3222" stroke-width="2.2" stroke-linecap="round" />
+
+                <!-- 荧光黄小圆纽扣 -->
+                <circle cx="268" cy="378" r="6" fill="#D6E854" stroke="#4A3222" stroke-width="2.8" />
+
+                <!-- 翻领荧光绿镶边 -->
+                <path d="M214 306 L254 338 L298 306 L312 316 L262 349 L254 338 L244 349 L198 316 Z"
+                      fill="#2A334A" stroke="#C8DF52" stroke-width="4.5" stroke-linejoin="round" />
+                <path d="M204 312 L245 346 L254 336 L263 346 L306 312"
+                      fill="none" stroke="#4A3222" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+
+                <!-- 胸口珊瑚红小铭牌 -->
+                <rect x="294" y="340" width="32" height="13" rx="4" fill="#E85D68" stroke="#4A3222" stroke-width="3" />
+                <line x1="299" y1="344.5" x2="320" y2="344.5" stroke="#FF9AA2" stroke-width="2" stroke-linecap="round" />
+
+                <!-- 铭牌下方口袋线 -->
+                <path d="M294 374 Q314 377 334 372" fill="none" stroke="#181E2E" stroke-width="3.5" stroke-linecap="round" />
+                <path d="M295 376 Q314 379 333 374" fill="none" stroke="#455273" stroke-width="1.5" stroke-linecap="round" />
+              </g>
+
+              <!-- 6. 右臂与手摇绿色折扇（画面左侧） -->
+              <g class="mascot-fan-group">
+                <!-- 藏青色袖子 -->
+                <path d="M188 312 C164 322, 152 346, 158 370 C164 382, 182 384, 198 374 L204 348 Z"
+                      fill="url(#navyCoat)" stroke="#4A3222" stroke-width="4.5" stroke-linejoin="round" />
+                <!-- 袖口绿边 -->
+                <path d="M161 352 Q178 358 192 350" fill="none" stroke="#C8DF52" stroke-width="4.5" stroke-linecap="round" />
+
+                <!-- 展开的绿色传统折扇 -->
+                <g class="pipe" stroke="#442b1e" stroke-linejoin="round" stroke-linecap="round">
+                  <path d="M229 338C188 384 116 384 90 345" fill="none" stroke-width="22"/>
+                  <path d="M226 338C188 377 130 384 92 342" stroke="#9B5938" stroke-width="10" fill="none"/>
+                  <path d="M58 299Q60 368 94 365Q127 365 126 299Z" fill="#AE5030" stroke-width="6"/>
+                  <path d="M66 313L70 332Q91 337 119 331L122 313Z" fill="#FDC766" stroke="none"/>
+                  <ellipse cx="92" cy="298" rx="37" ry="11" fill="#F6C364" stroke-width="6"/>
+                  <ellipse cx="92" cy="298" rx="26" ry="5" fill="#543022" stroke="none"/>
+                  <path d="M73 340Q77 353 85 354" fill="none" stroke="#F0955C" stroke-width="5"/>
+                </g>
+
+                <g class="fan"><g transform="translate(0, 0)">
+                  <!-- 扇面底色 -->
+                  <path d="M126 306 C158 272, 224 274, 266 318 C275 328, 282 342, 284 358 L194 362 Z"
+                        fill="#B5D975" stroke="#4A3222" stroke-width="4.2" stroke-linejoin="round" />
+                  <!-- 折扇明暗褶皱条 -->
+                  <path d="M194 362 L145 292 L166 284 Z" fill="#C4E388" />
+                  <path d="M194 362 L188 281 L210 284 Z" fill="#A4CC62" />
+                  <path d="M194 362 L232 292 L251 304 Z" fill="#C4E388" />
+                  <path d="M194 362 L266 318 L278 336 Z" fill="#A4CC62" />
+
+                  <!-- 左侧淡奶油小圆月纹饰 -->
+                  <circle cx="164" cy="316" r="9.5" fill="#F4F8D9" opacity="0.88" />
+
+                  <!-- 扇面折痕细线 -->
+                  <g stroke="#7A9F45" stroke-width="2" stroke-linecap="round" opacity="0.7">
+                    <line x1="194" y1="362" x2="147" y2="293" />
+                    <line x1="194" y1="362" x2="167" y2="285" />
+                    <line x1="194" y1="362" x2="189" y2="282" />
+                    <line x1="194" y1="362" x2="211" y2="285" />
+                    <line x1="194" y1="362" x2="233" y2="294" />
+                    <line x1="194" y1="362" x2="253" y2="306" />
+                    <line x1="194" y1="362" x2="270" y2="324" />
+                  </g>
+
+                  <!-- 扇面外描边二次加固 -->
+                  <path d="M126 306 C158 272, 224 274, 266 318 C275 328, 282 342, 284 358 L194 362 Z"
+                        fill="none" stroke="#4A3222" stroke-width="4.2" stroke-linejoin="round" />
+
+                  <!-- 竹木扇骨 -->
+                  <g stroke="#8C643C" stroke-width="3.2" stroke-linecap="round">
+                    <line x1="194" y1="362" x2="166" y2="328" />
+                    <line x1="194" y1="362" x2="182" y2="324" />
+                    <line x1="194" y1="362" x2="198" y2="324" />
+                    <line x1="194" y1="362" x2="215" y2="329" />
+                    <line x1="194" y1="362" x2="230" y2="338" />
+                  </g>
+                  <!-- 底部主竹柄 -->
+                  <rect x="190" y="357" width="96" height="9" rx="4.5" fill="#C8A26E" stroke="#4A3222" stroke-width="3.5" />
+                </g></g>
+
+                <!-- 握住折扇的奶油白小爪 -->
+                <path d="M174 348 C186 342, 204 348, 206 362 C208 374, 194 382, 179 378 C168 375, 165 355, 174 348 Z"
+                      fill="#FBF3E0" stroke="#4A3222" stroke-width="4.2" />
+                <path d="M194 356 L186 360 M196 364 L188 367" stroke="#4A3222" stroke-width="2.6" stroke-linecap="round" />
+              </g>
+
+              <!-- 7. 柴犬大圆头 + 墨镜 + 军师帽 -->
+              <g class="mascot-head">
+
+                <!-- 左耳 -->
+                <path d="M162 178 C148 134, 152 102, 172 98 C192 94, 214 116, 224 140 Z"
+                      fill="url(#furGold)" stroke="#4A3222" stroke-width="4.5" stroke-linejoin="round" />
+                <!-- 左耳粉红内耳 + 奶油绒毛缺口 -->
+                <path d="M168 162 C160 136, 164 114, 176 112 C188 110, 202 126, 208 144 Z"
+                      fill="#F3A39E" stroke="#4A3222" stroke-width="2.8" stroke-linejoin="round" />
+                <path d="M164 152 L176 146 L172 158" fill="#FDF6E6" stroke="#4A3222" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+                <!-- 右耳 -->
+                <path d="M358 178 C372 134, 368 102, 348 98 C328 94, 306 116, 296 140 Z"
+                      fill="url(#furGold)" stroke="#4A3222" stroke-width="4.5" stroke-linejoin="round" />
+                <!-- 右耳粉红内耳 + 奶油绒毛缺口 -->
+                <path d="M352 162 C360 136, 356 114, 344 112 C332 110, 318 126, 312 144 Z"
+                      fill="#F3A39E" stroke="#4A3222" stroke-width="2.8" stroke-linejoin="round" />
+                <path d="M356 152 L344 146 L348 158" fill="#FDF6E6" stroke="#4A3222" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+                <!-- 圆滚滚柴犬头部主轮廓 -->
+                <path d="M260 116 C332 116, 380 162, 380 226 C380 286, 336 322, 260 322 C184 322, 140 286, 140 226 C140 162, 188 116, 260 116 Z"
+                      fill="url(#furGold)" stroke="#4A3222" stroke-width="4.5" />
+
+                <!-- 奶油白下半脸颊与嘴套 -->
+                <path d="M142 224 C166 232, 198 226, 224 236 C240 242, 250 232, 260 232 C270 232, 280 242, 296 236 C322 226, 354 232, 378 224 C380 284, 336 320, 260 320 C184 320, 140 284, 142 224 Z"
+                      fill="url(#creamFur)" />
+
+                <!-- 头部外描边再压一层保持干净 -->
+                <path d="M260 116 C332 116, 380 162, 380 226 C380 286, 336 322, 260 322 C184 322, 140 286, 140 226 C140 162, 188 116, 260 116 Z"
+                      fill="none" stroke="#4A3222" stroke-width="4.5" />
+
+                <!-- 额头两颗经典柴犬豆豆眉 -->
+                <ellipse cx="222" cy="154" rx="10" ry="6.5" transform="rotate(-10 222 154)" fill="#FDF6E6" />
+                <ellipse cx="298" cy="154" rx="10" ry="6.5" transform="rotate(10 298 154)" fill="#FDF6E6" />
+
+                <!-- 脸颊两侧粉红腮红 -->
+                <ellipse cx="176" cy="264" rx="18" ry="9.5" class="blush" fill="#F4A6A6" opacity="0.82" />
+                <ellipse cx="344" cy="264" rx="18" ry="9.5" class="blush" fill="#F4A6A6" opacity="0.82" />
+
+                <!-- 圆润小黑鼻与高光 -->
+                <path d="M246 251 C246 244, 274 244, 274 251 C274 259, 266 264, 260 264 C254 264, 246 259, 246 251 Z"
+                      fill="#463022" />
+                <ellipse cx="255" cy="249" rx="4.5" ry="2.2" fill="#8C6B57" opacity="0.75" />
+
+                <!-- 微笑猫咪嘴 + 右侧一颗傲娇小虎牙 -->
+                <g class="usual-mouth">
+<path d="M260 263 L260 272" stroke="#4A3222" stroke-width="4" stroke-linecap="round" />
+                <path d="M234 274 C240 284, 254 283, 260 272 C266 283, 280 284, 288 272"
+                      fill="none" stroke="#4A3222" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                <!-- 白色小虎牙 -->
+                <path d="M275 278 L280 288 L284 276 Z"
+                      fill="#FFFFFF" stroke="#4A3222" stroke-width="2.8" stroke-linejoin="round" />
+                </g>
+                <g class="joy-mouth">
+                  <path d="M233 273Q257 283 286 273C283 308 240 308 233 273Z" fill="#632E1C" stroke="#452711" stroke-width="4"/>
+                  <path d="M244 290Q260 282 275 290Q259 306 244 290Z" fill="#F69285"/>
+                </g>
+                <ellipse class="surprise-mouth" cx="260" cy="284" rx="12.5" ry="14.5" fill="#632E1C" stroke="#4A3222" stroke-width="3.5"/>
+
+                <!-- 8. 金边大圆墨镜（透出弯弯笑眼） -->
+                <g class="mascot-glasses">
+                  <!-- 镜腿 -->
+                  <path d="M140 206 L158 208 M362 208 L380 206" stroke="url(#goldRim)" stroke-width="6" stroke-linecap="round" />
+                  <path d="M140 206 L158 208 M362 208 L380 206" stroke="#4A3222" stroke-width="1.8" stroke-linecap="round" opacity="0.6" />
+
+                  <!-- 金色鼻梁架 -->
+                  <path d="M250 208 Q260 198 270 208" fill="none" stroke="url(#goldRim)" stroke-width="6.5" stroke-linecap="round" />
+                  <path d="M250 208 Q260 198 270 208" fill="none" stroke="#4A3222" stroke-width="2" stroke-linecap="round" opacity="0.55" />
+
+                  <!-- 左镜片 -->
+                  <circle cx="204" cy="212" r="46" fill="url(#lensGrad)" class="lens" />
+                  <!-- 透出的弯弯笑眼（左） -->
+                  <path class="lens-eye" d="M188 214 Q204 202 220 214" fill="none" stroke="#1E1109" stroke-width="5.5" stroke-linecap="round" opacity="0.88" />
+                  <!-- 左镜片斜向反光与动态扫光 -->
+                  <g clip-path="url(#leftLensClip)">
+                    <g class="gloss">
+                    <path d="M168 258 L224 164 L236 164 L180 258 Z" fill="#FFFFFF" opacity="0.16" />
+                    <path d="M186 258 L242 164 L248 164 L192 258 Z" fill="#FFFFFF" opacity="0.12" />
+                    <g transform="translate(204 212) skewX(-30) translate(-204 -212)"></g>
+                    <rect class="glasses-glint" x="180" y="155" width="38" height="115" transform="skewX(-22)" fill="url(#glintGrad)" /></g>
+                  </g>
+                  <!-- 左镜框（双层暖金+暗棕描边） -->
+                  <circle cx="204" cy="212" r="46" fill="none" stroke="url(#goldRim)" stroke-width="7.5" />
+                  <circle cx="204" cy="212" r="49.5" fill="none" stroke="#4A3222" stroke-width="2.5" />
+                  <circle cx="204" cy="212" r="42.5" fill="none" stroke="#4A3222" stroke-width="2" opacity="0.7" />
+
+                  <!-- 右镜片 -->
+                  <circle cx="316" cy="212" r="46" fill="url(#lensGrad)" class="lens" />
+                  <!-- 透出的弯弯笑眼（右） -->
+                  <path class="lens-eye" d="M300 214 Q316 202 332 214" fill="none" stroke="#1E1109" stroke-width="5.5" stroke-linecap="round" opacity="0.88" />
+                  <!-- 右镜片斜向反光与动态扫光 -->
+                  <g clip-path="url(#rightLensClip)">
+                    <g class="gloss">
+                    <path d="M280 258 L336 164 L348 164 L292 258 Z" fill="#FFFFFF" opacity="0.16" />
+                    <path d="M298 258 L354 164 L360 164 L304 258 Z" fill="#FFFFFF" opacity="0.12" />
+                    <g transform="translate(316 212) skewX(-30) translate(-316 -212)"></g>
+                    <rect class="glasses-glint" x="292" y="155" width="38" height="115" transform="skewX(-22)" fill="url(#glintGrad)" /></g>
+                  </g>
+                  <!-- 右镜框 -->
+                  <circle cx="316" cy="212" r="46" fill="none" stroke="url(#goldRim)" stroke-width="7.5" />
+                  <circle cx="316" cy="212" r="49.5" fill="none" stroke="#4A3222" stroke-width="2.5" />
+                  <circle cx="316" cy="212" r="42.5" fill="none" stroke="#4A3222" stroke-width="2" opacity="0.7" />
+                <g class="joy-eye" fill="none" stroke="#392114" stroke-width="9.5" stroke-linecap="round"><path d="M181 220 Q204 187 227 220"/><path d="M293 220 Q316 187 339 220"/></g>
+                  <g class="shock-eyes"><g transform="translate(204,212)"><circle r="20" fill="#FFFFFF" stroke="#4A3222" stroke-width="3.5"/><circle r="8.5" fill="#241818"/><circle cx="-3" cy="-3" r="2.8" fill="#FFFFFF"/></g><g transform="translate(316,212)"><circle r="20" fill="#FFFFFF" stroke="#4A3222" stroke-width="3.5"/><circle r="8.5" fill="#241818"/><circle cx="-3" cy="-3" r="2.8" fill="#FFFFFF"/></g></g>
+                </g>
+
+                <!-- 9. 藏青军师帽 + 嫩绿羽毛 + 菱形徽章 -->
+                <g class="mascot-cap">
+                  <!-- 右侧插着的绿羽毛 -->
+                  <g class="mascot-feather">
+                    <path d="M292 104 C312 72, 348 54, 386 50 C368 74, 344 96, 304 110 Z"
+                          fill="url(#featherGrad)" stroke="#4A3222" stroke-width="3.8" stroke-linejoin="round" />
+                    <!-- 羽毛主脉与小羽丝 -->
+                    <path d="M298 106 C324 84, 352 68, 378 55" fill="none" stroke="#3F6E23" stroke-width="2.6" stroke-linecap="round" />
+                    <path d="M324 86 L332 72 M344 74 L350 62 M334 86 L348 84" stroke="#3F6E23" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+                  </g>
+
+                  <!-- 帽子主体 -->
+                  <path d="M202 124 C202 86, 218 72, 260 72 C302 72, 318 86, 318 124 Z"
+                        fill="url(#navyCoat)" stroke="#4A3222" stroke-width="4.5" stroke-linejoin="round" />
+
+                  <!-- 深炭青帽带 -->
+                  <path d="M200 112 Q260 104 320 112 L320 126 Q260 118 200 126 Z"
+                        fill="#1E2434" stroke="#4A3222" stroke-width="3.5" stroke-linejoin="round" />
+
+                  <!-- 弧形帽檐 -->
+                  <path d="M196 126 C214 114, 306 114, 324 126 C322 138, 296 142, 260 140 C224 142, 198 138, 196 126 Z"
+                        fill="#2E3852" stroke="#4A3222" stroke-width="4.5" stroke-linejoin="round" />
+
+                  <!-- 中央荧光黄绿菱形徽章 -->
+                  <polygon points="260,101 271,113 260,125 249,113"
+                           fill="#E6F25E" stroke="#4A3222" stroke-width="3.2" stroke-linejoin="round" />
+                  <polygon points="260,104 268,113 260,113" fill="#FFFFFF" opacity="0.45" />
+                </g>
+
+              <g class="sleuth-cap-wrap"><g class="sleuth-cap" stroke="#402E23" stroke-width="5" stroke-linejoin="round">
+                  <path d="M188 122Q184 73 229 55Q284 33 313 79Q333 106 330 136Z" fill="url(#tweed)"/>
+                  <path d="M220 117Q219 73 253 50Q299 62 313 141" fill="none" stroke-width="3"/>
+                  <path d="M204 98Q224 121 205 154L178 155Q171 109 204 98ZM309 97Q340 108 343 157L313 154Q300 134 309 97Z" fill="#985732"/>
+                  <path d="M194 121Q235 97 317 123L359 154Q330 168 279 151L213 139Q199 138 194 121Z" fill="#CB8A53"/>
+                  <path d="M213 136Q271 135 310 151Q332 159 356 154" fill="none" stroke="#6C4027" stroke-width="4"/>
+                  <path d="M248 50q-36 -20 -33 9q26 0 33 -9q20 -24 35 -5q-9 13 -35 5Z" fill="#744426"/>
+                </g></g>
+
+              </g><!-- /mascot-head -->
+            </g><!-- /mascot-body-root -->
+
+<g class="thinking-mark" stroke="#36405A" stroke-width="5" fill="#fff">
+              <circle cx="128" cy="134" r="6"/><circle cx="100" cy="115" r="11"/>
+              <rect x="40" y="34" width="120" height="65" rx="32"/>
+              <g stroke="none" fill="#1f293d"><circle cx="72" cy="67" r="8"/><circle cx="100" cy="67" r="8"/><circle cx="128" cy="67" r="8"/></g>
+            </g>
+<g class="surprise-mark" fill="#EA580C" stroke="#7D310E" stroke-width="4" stroke-linejoin="round" transform="rotate(-16 127 68)">
+              <path d="M114 66L107 14Q125 6 142 14L133 66Z"/><circle cx="123" cy="86" r="11"/>
+              <path d="M91 66L65 49M97 90L64 94" fill="none" stroke="#EA580C" stroke-width="9" stroke-linecap="round"/>
+            </g>
+<g class="confirm-mark">
+              <circle cx="102" cy="77" r="49" fill="#B8E96C" stroke="#284231" stroke-width="6"/>
+              <path d="M77 77l16 16 33-34" fill="none" stroke="#284231" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+<g class="little-heart">
+              <path d="M112 112C103 100 44 74 65 43Q87 19 112 49Q139 18 161 45C180 77 130 96 112 112Z" fill="#EC685B" stroke="#9C382F" stroke-width="5"/>
+              <path d="M76 59Q79 44 91 47" fill="none" stroke="#FFF1D0" stroke-width="6" stroke-linecap="round"/>
+            </g>
+<path class="hi-lines" d="M428 198L446 178M443 217L473 212M447 237L470 244" stroke="#EA580C" stroke-linecap="round" stroke-width="8" fill="none"/>
+          </svg>
+  </button>
+<b id="dogStatus"></b></section></aside></main>
+<dialog id="importBox" aria-label="导入记录"><button class="link closeBox" data-act="closeBox">关闭</button>
+    <section class="panel intake" id="intake" aria-labelledby="inputTitle">
+      <div class="intake-main">
+        <div class="record-info">
+          <h2 id="inputTitle"><svg class="icon" aria-hidden="true"><use href="#folder"/></svg>聊天记录</h2>
+          <div id="summary" class="summary"></div>
+        </div>
+        <div class="button-row" id="actions" role="group" aria-label="导入和抽取"></div>
+      </div>
+      <p class="hint">选择文件会先在本机预览。在线识图、自由文本识别和抽取会向设定的模型服务发送相关内容。</p>
+      <div id="chatPicker" hidden></div>
+      <div id="stats"></div><div id="extraction"></div>
+      <div class="feedback" role="status"></div>
+    </section>
+</dialog>
+<dialog id="rooms" aria-label="双端协商"><button class="link closeBox" data-act="closeBox">关闭</button><h2>双端协商</h2>
+<div id="lobby"><h3>创建房间 · A 方</h3><p>局域网建房会启动中继，请仅在可信网络使用。也可指定独立中继。</p>
+<select id="hostType"><option value="lan">局域网</option><option value="server">独立中继</option></select>
+<input id="hostAddress" placeholder="本机 IPv4（留空自动选择）"><button class="btn primary" data-act="create">创建房间</button>
+<h3>加入房间 · B 方</h3><p>仅使用可信来源的口令。加入后沿用这台电脑上「我的偏好」，无需重填。</p>
+<textarea id="token" placeholder="粘贴 WP2: 邀请口令"></textarea><button class="btn outline" data-act="join">加入房间</button></div>
+<div id="members" hidden><p id="roomInfo"></p><div id="share"><p>仅私发给 TA，勿公开口令。</p><textarea id="secret" readonly></textarea><button class="link" data-act="copyInvite">复制邀请口令</button></div>
+<p>双方各自保存本机偏好。就绪后本轮偏好锁定，开始前可取消就绪。</p><button class="btn primary" data-act="ready"></button>
+<button class="btn outline" data-act="reconnect-room" hidden>立即重连</button> <button class="btn outline" data-act="leave">离开房间</button>
+<div id="fallback"><p>中继和对方能看到公开发言、候选和状态。配置模型后，本机偏好和反对理由可能发给自己的模型服务。双方可自愿授权中继在协商失败时寻找共同选项。</p><button class="link" data-act="fallback"></button></div></div><div class="feedback" role="status"></div></dialog>
+  <input type="file" id="chatFile" accept=".json,.txt" hidden>
+  <input type="file" id="shotFile" accept="image/png,image/jpeg,image/gif,image/webp" multiple hidden>
+  <dialog id="editEvent" aria-label="修改伏笔">
+    <form id="editEventForm">
+      <h2>修改伏笔</h2>
+      <p id="eventEvidence" class="hint"></p>
+      <label>事件<input name="event" maxlength="120" required></label>
+      <label>日期<input type="date" name="when" required></label>
+      <div class="feedback" role="status"></div>
+      <div class="form-foot"><button type="button" class="btn outline" data-act="closeBox">取消</button>
+        <button class="btn primary" type="submit">保存</button></div>
+    </form>
+  </dialog>
+  <dialog id="legacyBox" aria-label="选择旧卡资料"><h2>找回旧版偏好</h2>
+    <p class="hint">旧卡可能是替朋友填写的。只勾选属于你的项目，所选项会替换目前的值。原件和迁移前的备份都会保留。</p>
+    <div id="legacyFields"></div><div class="feedback"></div>
+    <div class="form-foot"><button class="btn outline" data-act="closeBox">取消</button><button class="btn primary" data-act="migrate">迁入所选项</button></div>
+  </dialog>
+  <dialog id="settings" aria-labelledby="settingsTitle">
+    <form id="settingsForm">
+      <div class="panel-head">
+        <h2 id="settingsTitle">模型接口设置</h2>
+        <button class="icon-button" type="button" data-act="dismiss-settings" aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div id="settingsBody">
+        <label>接口地址（OpenAI 兼容）<input id="cfgBase" type="url" placeholder="https://api.example.com/v1" autocomplete="off" spellcheck="false"></label>
+        <label>API Key<input id="cfgKey" type="password" placeholder="sk-…" autocomplete="off"></label>
+        <div class="row2">
+          <label>文本模型<input id="cfgModel" list="modelList" placeholder="选择或输入模型名称" autocomplete="off" spellcheck="false"></label>
+          <button type="button" class="btn outline" data-act="refresh-models"><svg class="icon" aria-hidden="true"><use href="#refresh"/></svg>刷新模型列表</button>
+        </div>
+        <label>视觉模型（截图识别）<input id="cfgVision" list="modelList" placeholder="留空时使用文本模型" autocomplete="off" spellcheck="false"></label>
+        <datalist id="modelList"></datalist>
+        <label>代理地址（可选）<input id="cfgProxy" type="url" placeholder="http://127.0.0.1:7897" autocomplete="off" spellcheck="false"></label>
+        <p class="hint" id="cfgKeyNote"></p>
+          <button class="link" type="button" id="clearKey" data-act="clear-key">清除已保存的密钥</button>
+          <button class="btn outline" type="button" data-act="probe">测试连接</button>
+        <p class="hint">在线识别、抽取和谈判会将所需内容发给配置的模型接口。</p>
+      </div>
+      <div class="feedback" role="status"></div>
+      <div class="form-foot">
+        <button type="button" class="btn outline" data-act="dismiss-settings">取消</button>
+        <button type="button" class="btn primary" data-act="save-config">保存</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="pasteText" aria-labelledby="pasteTitle">
+    <form id="pasteForm">
+      <div class="panel-head">
+        <h2 id="pasteTitle">粘贴聊天文本</h2>
+        <button class="icon-button" type="button" data-act="dismiss-paste" aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <p class="hint" id="pasteHint">非标准格式的文本会提交给配置的模型识别。</p>
+      <p class="hint">自由格式文本每次最多 2 万字符。更长的记录请分段导入。</p>
+      <div id="pasteBody"><textarea id="pasteArea" rows="8" placeholder="[2026-12-25 20:04] 我: 周一晚上有空吗？" spellcheck="false"></textarea></div>
+      <div class="feedback" role="status"></div>
+      <div class="form-foot">
+        <button type="button" class="btn outline" data-act="dismiss-paste">取消</button>
+        <button type="submit" class="btn primary" id="pasteSubmit">识别并预览</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="preview" aria-labelledby="pvTitle">
+    <form id="previewForm">
+      <div class="panel-head">
+        <h2 id="pvTitle">识别结果预览</h2>
+        <button class="icon-button" type="button" data-act="dismiss-preview" aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <p class="hint">识别结果不会直接入库。请核对发言人和日期。</p>
+      <div id="pvBody"></div>
+      <div class="feedback" role="status"></div>
+      <div class="form-foot">
+        <div class="left"><button type="button" class="btn outline" data-act="pv-flip">互换双方</button></div>
+        <div class="left"><button type="button" class="btn outline" data-act="dismiss-preview">取消</button><button type="button" class="btn primary" data-act="pv-confirm">确认导入</button></div>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="access" aria-labelledby="accessTitle">
+    <form id="accessForm">
+      <div class="panel-head">
+        <h2 id="accessTitle"></h2>
+        <button class="icon-button" type="button" data-act="dismiss" aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <p class="hint" id="cardHint"></p>
+      <div id="formBody"></div>
+      <div class="feedback" role="alert"></div>
+      <div class="form-foot">
+        <button type="button" class="btn outline" data-act="dismiss">取消</button>
+        <button type="submit" id="saveCard" class="btn primary">载入偏好</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="rejectDialog" aria-labelledby="rejectTitle" aria-describedby="rejectHint">
+    <form id="rejectForm">
+      <h2 id="rejectTitle">反对当前方案</h2>
+      <p class="hint" id="rejectHint">原因仅供己方军师参考，不会发给对方。可跳过，直接重新谈判。</p>
+      <fieldset class="reasons">
+        <legend class="sr-only">选择一个原因（可选）</legend>
+        <label><input type="radio" name="reason" value="时间不合适">时间不合适</label>
+        <label><input type="radio" name="reason" value="地点不合适">地点不合适</label>
+        <label><input type="radio" name="reason" value="预算不合适">预算不合适</label>
+        <label><input type="radio" name="reason" value="不喜欢该活动">不喜欢该活动</label>
+        <label><input type="radio" name="reason" value="饮食偏好不符">饮食偏好不符</label>
+        <label><input type="radio" name="reason" value="想换一个方案">想换一个方案</label>
+        <label><input type="radio" name="reason" value="其他原因">其他原因</label>
+      </fieldset>
+      <textarea name="custom" maxlength="200" rows="3" aria-label="其他原因" placeholder="可填写其他原因，最多 200 字" hidden></textarea>
+      <div class="form-foot">
+        <button type="button" class="link" data-act="closeBox">取消</button>
+        <button type="submit" class="btn outline" value="skip">跳过原因</button>
+        <button type="submit" class="btn primary">反对并重新谈判</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="decision" aria-labelledby="askTitle" aria-describedby="askText">
+    <form method="dialog">
+      <h2 id="askTitle"></h2>
+      <p id="askText"></p>
+      <div class="form-foot">
+        <button type="submit" class="btn outline" value="cancel" autofocus>取消</button>
+        <button type="submit" id="accept" class="btn primary" value="ok">确认</button>
+      </div>
+    </form>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <noscript>请启用 JavaScript，通过本地核心服务使用狗头军师。</noscript>
+  <script>
+  'use strict';
+  (() => {
+    const $ = selector => document.querySelector(selector);
+    const $$ = selector => [...document.querySelectorAll(selector)];
+    const html = value => String(value ?? '').replace(/[&<>"']/g, c =>
+      ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'})[c]);
+    const icon = name => `<svg class="icon i-${name}" aria-hidden="true"><use href="#${name}"/></svg>`;
+    const opt = (value, label, selected) =>
+      `<option value="${html(value)}"${value === selected ? ' selected' : ''}>${html(label)}</option>`;
+    const slotMap = {
+      morning: ['上午','09:00','11:30'], noon: ['中午','11:30','14:00'],
+      aft: ['下午','14:00','17:00'], eve: ['傍晚','19:00','21:00'], night: ['夜间','21:00','23:00']
+    };
+    const dietMap = {spicy:'辣', seafood:'海鲜', high_fat:'高脂食物', raw:'生食'};
+    const fields = {time_slots:'可用时段', diet_avoid:'饮食忌口', max_budget:'人均预算', noise:'环境偏好', explicit_any:'是否都行', note:'备注'};
+    const labels = {due:'已到期', pending:'待发生', closed:'已回访'};
+    const day = date => '周' + '日一二三四五六'[new Date(date + 'T12:00:00').getDay()];
+    const slotKey = s => (s.slot || 'eve').split('_').at(-1);
+    const range = s => {
+      const [,start,end] = slotMap[slotKey(s)] || [];
+      return [s.start_time || start, s.end_time || end].filter(Boolean).join('–');
+    };
+    const shortDate = date => (date || '').slice(5).replace('-', '/');
+    const fileOpen = location.protocol === 'file:';
+    // 单人界面只请求己方视角。视角隔离不提供操作系统级权限隔离。
+    const me = 'a';
+    let role = null, room = null, topicIndex = 0, refreshing = false;
+    let state = null, busy = false, syncing = false, online = false;
+    let controller, polling = false, generation = 0, timer, toastTimer;
+    let filter = 'all', reportOpen = false, report = null, resultMeta = null;
+    let expanded = new Set();
+    let showAll = false, categoryDraft = false;
+    let healthInfo = null, previewData = null;      // /api/health 结果；截图/文本转写的预览数据
+    const access = $('#access'), decision = $('#decision'), file = $('#chatFile');
+    const settings = $('#settings'), pasteText = $('#pasteText'), preview = $('#preview'), shotFile = $('#shotFile');
+    const SOURCE_LABELS = {json:'JSON 文件', text:'TXT 文本', screenshot:'聊天截图', paste:'粘贴文本', structured:'结构化数据'};
+    const CHEAP_HINTS = ['haiku', 'mini', 'flash', 'lite'];   // 视觉模型自动预选关键词（不硬编码具体模型名）
+
+    function toast(message = '') {
+      clearTimeout(toastTimer);
+      $('#toast').textContent = message;
+      if (message) toastTimer = setTimeout(() => { $('#toast').textContent = ''; }, 3000);
+    }
+    function ask(title, text, action, destructive = false) {
+      $('#askTitle').textContent = title;
+      $('#askText').textContent = text;
+      $('#accept').textContent = action;
+      $('#accept').className = 'btn ' + (destructive ? 'danger' : 'primary');
+      decision.returnValue = '';
+      return new Promise(resolve => {
+        // The dialog close event can be deferred in a hidden WebView.
+        const controller = new AbortController();
+        const options = {signal:controller.signal};
+        const finish = confirmed => {
+          controller.abort();
+          if (decision.open) decision.close(confirmed ? 'ok' : 'cancel');
+          resolve(confirmed);
+        };
+        decision.querySelector('form').addEventListener('submit', e => {
+          e.preventDefault();
+          finish(e.submitter?.value === 'ok');
+        },options);
+        decision.addEventListener('cancel', e => { e.preventDefault(); finish(false); },options);
+        decision.addEventListener('close', () => { if (!decision.open) finish(false); },options);
+        decision.showModal();
+      });
+    }
+    function feedback(panel, message = '', type = 'error') {
+      const el = $(panel + ' .feedback');
+      el.className = 'feedback ' + type;
+      el.innerHTML = message ? icon(type === 'progress' ? 'loading' : type === 'ok' ? 'done' : 'alert') + '<span>' + html(message) + '</span>' : '';
+      if (message && panel === '#access') {
+        requestAnimationFrame(() => { if (access.open) access.scrollTop = access.scrollHeight; });
+      }
+    }
+    // 工作态由请求持有，短暂反馈只拥有自己的定时器。到期事件排在当前反馈之后。
+    const mascot = $('#mascot'), greeting = $('#greeting');
+    const greetings = ['军师在！', '汪，听着呢。', '慢慢来，我帮你记着。', '今天也给你撑腰。'];
+    let mascotTimer, motion = 'idle', lastTap = -Infinity, nextGreeting = 0, pendingDue = false;
+    function setMascot(next) {
+      clearTimeout(mascotTimer);
+      mascot.classList.remove('state-' + motion, 'with-heart');
+      motion = next;
+      mascot.classList.add('state-' + next);
+      if (next !== 'toast') greeting.textContent = '';
+      if (next === 'happy' && Math.random() < .30) mascot.classList.add('with-heart');
+      if (next === 'idle') flushDue();
+    }
+    function react(next, ms) {
+      setMascot(next);
+      mascotTimer = setTimeout(() => setMascot('idle'), ms);
+    }
+    function flushDue() {
+      if (!pendingDue || document.hidden || busy || transcribing || $('dialog[open]') || motion !== 'idle') return;
+      pendingDue = false;
+      react('shock', 3000);
+    }
+    function markDue() {
+      pendingDue = true;
+      flushDue();
+    }
+    function waveMascot() {
+      if (busy || transcribing || !['idle', 'wave'].includes(motion)) return;
+      react('wave', 1150);
+    }
+    mascot.addEventListener('mouseenter', waveMascot);
+    mascot.addEventListener('click', () => {
+      if (busy || transcribing || !['idle', 'wave'].includes(motion)) return;
+      const now = performance.now();
+      if (now - lastTap < 650 && now >= nextGreeting) {
+        nextGreeting = now + 20000;
+        lastTap = -Infinity;
+        greeting.textContent = greetings[Math.floor(Math.random() * greetings.length)];
+        react('toast', 2200);
+      } else {
+        lastTap = now;
+        waveMascot();
+      }
+    });
+    function visibilityChanged() {
+      mascot.classList.toggle('paused', document.hidden);
+      if (!document.hidden) {
+        flushDue();
+        checkDue();
+      }
+    }
+    mascot.classList.toggle('paused', document.hidden);
+    document.addEventListener('visibilitychange', visibilityChanged);
+    for (const dialog of [access,decision]) dialog.addEventListener('close', flushDue);
+
+
+    function updateHeader() {
+      const pending = busy || syncing || transcribing;
+      $('#health').className = 'health ' + (pending ? 'pending' : online ? 'online' : 'offline');
+      $('#health').textContent = pending ? '处理中' : online ? (healthInfo?.mock_mode ? '本机在线 · 模拟' : healthInfo?.llm_configured ? '本机在线 · 模型已配置' : '本机在线 · 规则模式') : '未连接';
+      $('#role').textContent = role ? (role === 'a' ? '房主' : '受邀方') : '我的军师';
+      $('#dogStatus').textContent = online ? (healthInfo?.llm_configured ? '模型已配置' : '本机在线') : '等待连接';
+      $('#imports').hidden = false;
+      $('#invite').textContent = room ? '我的房间' : '邀请 TA';
+      $('#reconnect').disabled = !!pending;
+      $('#openSettings').disabled = !!(pending || !state || !online);
+    }
+    function locked() {
+      return !!room && (room.starting || room.ready_pending || ['negotiating','confirming'].includes(room.phase) ||
+        (room.phase === 'waiting' && room.ready?.[role]));
+    }
+    function lockControls() {
+      updateHeader();
+      $$('main button:not(#reconnect),main select,main input,nav button,#intake button,#rooms button:not(.closeBox),#rooms input,#rooms select').forEach(b => {
+        b.disabled = !!(busy || transcribing || syncing || !state || !online || b.hasAttribute('data-unavailable'));
+      });
+      $$('#access button,#access input,#access select,#access textarea').forEach(b => b.disabled = busy);
+      if (locked()) {
+        $$('#imports,#intake button,[data-act=card],[data-act=delete-pref],[data-act=legacy],[data-act=renew],[data-act=restore-auto]').forEach(b=>b.disabled=true);
+      }
+    }
+    function connectionIssue(text) {
+      $('#network span').textContent = text;
+      $('#network').hidden = false;
+      $('#reconnect').hidden = fileOpen;
+    }
+    class ApiError extends Error {}
+    async function request(path, options = {}) {
+      if (fileOpen) throw new ApiError('静态预览不连接服务');
+      const response = await fetch('/api/' + path, {cache:'no-store', ...options});
+      if (!response.headers.get('content-type')?.includes('application/json')) {
+        throw new Error('无法连接到本地接口，请确认后端已启动。');
+      }
+      if (response.status === 404 && path === 'room/state') return null;
+      const body = await response.json();
+      if (!response.ok) {
+        const detail = body.detail;
+        throw new ApiError(typeof detail === 'string' ? detail : JSON.stringify(detail ?? response.status));
+      }
+      return body;
+    }
+    async function readState(signal) {
+      const snapshot = await request('room/state', {signal});
+      if (signal?.aborted) return;
+      room = snapshot;
+      role = room?.role ?? null;
+      document.documentElement.dataset.side = me;
+      const fresh = await request('state?side=' + me, {signal});
+      if (signal?.aborted) return;
+      if (fresh.side !== me || (fresh.profile?.side && fresh.profile.side !== me)) {
+        throw new ApiError('返回的视角不匹配，已停止显示数据。请重新连接。');
+      }
+      state = fresh;
+      applyRoom();
+      online = true;
+      $('#network').hidden = true;
+    }
+
+    // 重新连接前清除私有内容和临时表单。
+    function resetView() {
+      room = state = report = resultMeta = null;
+      filter = 'all';
+      expanded = new Set();
+      reportOpen = showAll = categoryDraft = false;
+      pendingDue = false;
+      setMascot('idle');
+      file.value = '';
+      if (access.open) access.close();
+      if (decision.open) decision.close();
+      $('#formBody').replaceChildren();
+      $('#cardHint').textContent = $('#accessTitle').textContent = '';
+      $('#askText').textContent = $('#askTitle').textContent = '';
+      $('#network').hidden = true;
+      $('#network span').textContent = '';
+      previewData = null;
+      for (const d of [settings, pasteText, preview, $('#rooms'), $('#importBox')]) if (d.open) d.close();
+      $$('.feedback').forEach(el => el.replaceChildren());
+      toast();
+      render();
+    }
+    async function connect(probe = false) {
+      if (busy) return;
+      const version = ++generation;
+      controller?.abort();
+      controller = new AbortController();
+      const {signal} = controller;
+      syncing = true;
+      resetView();
+      try {
+        if (fileOpen) throw new Error('请从 WingPaw 客户端打开。');
+        if (probe) {
+          const h = await request('health', {signal});
+          if (!h.ok) throw new Error('本地服务暂时不可用，请重新连接或重启应用。');
+          healthInfo = h;
+        }
+        if (signal.aborted) return;
+        await readState(signal);
+      } catch (e) {
+        if (version !== generation) return;
+        online = e instanceof ApiError;
+        connectionIssue(online || fileOpen ? e.message : '本地核心服务暂未响应，请点击重新连接或重启应用。');
+      } finally {
+        if (version === generation) {
+          syncing = false;
+          render();
+          if (state) checkDue();
+        }
+      }
+    }
+
+    async function checkDue() {
+      if (fileOpen || polling || busy || transcribing || syncing || !online || !state || document.hidden) return;
+      const version = generation;
+      polling = true;
+      try {
+        const data = await request('due', {signal:controller.signal});
+        if (version !== generation || busy || transcribing) return;
+        // Only a newly due event requires a fresh state. No periodic /state requests.
+        const dueIds = new Set(data.due.map(item => item.id));
+        if (state.foreshadowings.some(f => f.status === 'pending' && dueIds.has(f.id))) {
+          const fresh = await request('state?side=a', {signal:controller.signal});
+          if (version !== generation || busy || transcribing || fresh.side !== 'a' || fresh.profile?.side === 'b') return;
+          const arrived = fresh.foreshadowings.some(f => f.status === 'due' && dueIds.has(f.id)
+            && state.foreshadowings.some(old => old.id === f.id && old.status === 'pending'));
+          state = fresh;
+      applyRoom();
+          if (arrived) markDue();
+          showTopic();
+          renderReminders();
+          lockControls();
+        }
+      } catch (e) {
+        if (version !== generation || e.name === 'AbortError') return;
+        if (e instanceof ApiError) feedback('#memory', e.message);
+        else {
+          online = false;
+          connectionIssue('后端连接已断开，提醒已暂停更新。');
+          lockControls();
+        }
+      } finally { polling = false; }
+    }
+    setInterval(checkDue, 60000);
+
+    // Serialize all mutations, including the authoritative state read that follows each one.
+    async function write(path, {data, panel, button, loading, progress, success, after, raw} = {}) {
+      if (!online || !state || busy || syncing || transcribing) return;
+      ++generation;
+      busy = true;
+      const negotiating = path === 'negotiate' || path === 'reject';
+      if (negotiating) {
+        $('#negotiation').classList.add('working');
+        feedback('#proposal');
+        renderPlan(true);
+      }
+      setMascot(negotiating ? 'detective' : 'think');
+      const previous = button?.innerHTML;
+      if (button) button.innerHTML = icon('loading') + (button.classList.contains('icon-button') ? '' : html(loading || '处理中'));
+      feedback(panel);
+      lockControls();
+      const start = Date.now();
+      if (progress) {
+        const tick = () => feedback(panel, progress + ' · 已用 ' + Math.floor((Date.now() - start) / 1000) + ' 秒', 'progress');
+        tick();
+        timer = setInterval(tick, 1000);
+      }
+      let posted = false, reaction = 'idle';
+      try {
+        const options = {method:'POST'};
+        if (raw) {
+          options.body = await raw.arrayBuffer();
+        } else if (data !== undefined) {
+          options.headers = {'Content-Type':'application/json'};
+          options.body = JSON.stringify(data);
+        }
+        const result = await request(path, options);
+        posted = true;
+        if (access.open) access.close();
+        await readState();
+        feedback(panel);
+        after?.(result);
+        if (path === 'negotiate') categoryDraft = false;
+        if (negotiating && resultMeta && result?.ruling_reason) resultMeta.reason = result.ruling_reason;
+        render(negotiating);
+        if (path === 'import' || path === 'import_structured'
+          || (path === 'negotiate' && state.proposal && ['negotiated','ruling'].includes(result.source))) {
+          reaction = 'happy';
+        } else if (path === 'confirm' && state.confirm?.[role]) {
+          reaction = 'confirmed';
+        }
+        if (success) toast(success);
+      } catch (e) {
+        const serverError = e instanceof ApiError;
+        if (!serverError || posted) {
+          online = serverError;
+          if (posted) { state = null; render(); }
+          const message = posted ? '已提交，但无法刷新数据。请重新连接查看最新结果。' : '连接中断，请重新连接并检查提交结果。';
+          connectionIssue(serverError ? e.message : message);
+          if (access.open) feedback(panel, message);
+        } else {
+          feedback(panel, e.message);
+        }
+      } finally {
+        clearInterval(timer);
+        busy = false;
+        if (reaction !== 'idle') react(reaction, 2400);
+        else setMascot('idle');
+        if (negotiating) {
+          $('#negotiation').classList.remove('working');
+          if (!posted) renderPlan();
+          showRoom();
+        } else if (button?.isConnected && button.querySelector('.i-loading')) button.innerHTML = previous;
+        lockControls();
+        if (posted && path === 'extract') checkDue();
+        if (posted && path === 'negotiate' && state?.proposal) {
+          // 谈判记录紧接输入区出现，同时提供直接跳至方案书的操作。
+          const section = $('#negotiation');
+          if (section.getBoundingClientRect().bottom > innerHeight) section.scrollIntoView({block:'start'});
+        }
+      }
+    }
+
+    function render(animate = false) {
+      renderInput();
+      renderReminders();
+      renderProfile();
+      renderDialogue(animate);
+      renderPlan();
+      showTopic();
+      showRoom();
+      lockControls();
+    }
+    function warnings(messages = []) {
+      return messages.map(m => `<div class="notice">${icon('alert')}<span>${html(m)}</span></div>`).join('');
+    }
+    function renderInput() {
+      const stats = state?.import_stats || null;
+      const count = state?.messages_count ?? stats?.kept ?? 0;
+      const setup = !!(healthInfo && !healthInfo.llm_configured && !healthInfo.mock_mode);
+      const first = count ? 'outline' : 'primary';
+      $('#actions').innerHTML = `
+        <button type="button" class="btn ${first}" data-act="import" aria-label="导入聊天记录文件">${icon('upload')}导入文件</button>
+        <button type="button" class="btn outline" data-act="paste">${icon('chat')}粘贴文本</button>
+        <button type="button" class="btn outline" data-act="shot" ${setup ? 'data-unavailable' : ''}>${icon('image')}导入截图</button>
+        <button type="button" class="btn extract ${count ? 'ink' : 'outline'}" data-act="extract" ${count && !setup ? '' : 'data-unavailable'}>${icon('scan')}抽取记忆</button>`;
+      const record = count || stats
+        ? `<span class="imported">${state.chat_name ? html(state.chat_name)+' · ' : ''}已导入 <b>${html(count)}</b> 条</span>`
+        : '暂无记录';
+      const details = stats ? `<button type="button" data-act="stats" class="link" aria-expanded="${reportOpen}" aria-controls="stats">统计${icon('down')}</button>` : '';
+      $('#summary').innerHTML = syncing ? '读取中…' : !state ? '等待连接' : record + details +
+        (setup ? '<button type="button" class="link" data-act="settings">配置模型</button>' : '');
+      const chats = state?.archived_chats || [];
+      $('#chatPicker').hidden = !chats.length;
+      $('#chatPicker').innerHTML = chats.length ? '<label>历史会话<select id="pastChat">' + chats.map(c =>
+        opt(c.id, (c.name || '未命名')+' · '+c.count+' 条 · '+c.when, '')).join('') +
+        '</select></label><button type="button" class="btn outline" data-act="switch-chat">切换会话</button>' : '';
+      if (state?.foreshadowings?.length) {
+        $('#chatPicker').hidden=false;
+        $('#chatPicker').insertAdjacentHTML('beforeend','<button type="button" class="link" data-act="clear-events">清空当前会话的伏笔</button>');
+      }
+      const dataWarnings = state?.data_warnings || healthInfo?.data_warnings || [];
+      $('#stats').innerHTML = (stats ? (reportOpen ? statsMarkup(stats) : '') + warnings(stats.warnings) : '') + warnings(dataWarnings);
+      $('#extraction').innerHTML = report ? extractMarkup(report) : '';
+    }
+    function statsMarkup(s) {
+      const data = [
+        ['文件格式', SOURCE_LABELS[s.source] || s.source || '—'],
+        ['导入时间', s.imported_at], ['原始消息', s.total_in_source], ['保留消息', s.kept],
+        s.added !== undefined ? ['本次新增', s.added] : null,
+        s.deduped !== undefined ? ['自动去重', s.deduped] : null,
+        s.dropped_by_truncate !== undefined ? ['超出 90 天 / 200 条', s.dropped_by_truncate] : null,
+        ['我', s.self_count], ['TA', s.other_count], ['未知', s.unknown_count],
+        ['首条消息', s.first_time ?? '无'], ['末条消息', s.last_time ?? '无'],
+        ['滤除非文本', s.dropped_non_text], ['滤除空消息', s.dropped_empty],
+        ['时间无效', s.dropped_bad_time], ['未解析的行',s.dropped_unparsed_line],
+        ['早于 90 天', s.dropped_older_than_window], ['超出 200 条', s.dropped_beyond_limit]
+      ].filter(x => x && x[1] !== undefined);
+      return '<dl class="stats-grid">' + data
+        .map(([k,v]) => `<div><dt>${k}</dt><dd>${html(v)}</dd></div>`).join('') + '</dl>';
+    }
+    function extractMarkup(s) {
+      const notes = [];
+      if (s.date_fallback || s.profile_date_fallback) notes.push(`${s.date_fallback || 0} 条伏笔、${s.profile_date_fallback || 0} 条偏好的日期按 3 天后推算，请核对。`);
+      if (s.time_inferred || s.profile_time_inferred) notes.push(`${s.time_inferred || 0} 条伏笔、${s.profile_time_inferred || 0} 条偏好所依据的消息没有日期依据，日期按导入当天估算，请核对。`);
+      if (s.dropped_invalid || s.profile_dropped_invalid) notes.push(`已跳过 ${s.dropped_invalid || 0} 条无效伏笔和 ${s.profile_dropped_invalid || 0} 条无效偏好。`);
+      const skip = (s.skipped_card_fields || []).map(f => fields[f] || f);
+      return `<div class="report" ${reportOpen || skip.length ? '' : 'hidden'}>己方消息 ${html(s.self_messages_used)} 条 · 伏笔 ${html(s.foreshadowings)} 条 ${skip.length ? '已保留手动载入的' + html(skip.join('、')) + '。' : ''}</div>` + warnings(notes);
+    }
+
+    function renderReminders() {
+      const rows = state?.foreshadowings || [];
+      const visible = rows.map((f,i) => ({f,i})).filter(({f}) => filter === 'all' || f.status === filter);
+      const rank = {due:0, pending:1, closed:2};
+      visible.sort((a,b) => rank[a.f.status] - rank[b.f.status] || a.f.trigger_date.localeCompare(b.f.trigger_date));
+      const page = showAll ? visible : visible.slice(0,3);
+      const content = page.map(({f,i}) => {
+        const [year,month,date] = f.trigger_date.split('-');
+        const openers = f.openers || [];
+        const opened = openers.length && expanded.has(f.id);
+        const closed = f.status === 'closed';
+        const openerText = openers.length ? (opened ? '收起话题' : '查看话题') : '生成话题';
+        const fallback = f.date_fallback ? `<span class="estimated">${icon('alert')}日期为推算</span>` : '';
+        // 与 date_fallback 不同：这里表示伏笔所依据的消息本身没有日期依据（整批无时间分隔条）
+        const inferred = f.base_time_source === 'fallback' ? `<span class="estimated">${icon('clock')}基准时间为估算</span>` : '';
+        return `<li class="reminder ${html(f.status)}" data-row="${i}">
+          <div class="reminder-body">
+            <time datetime="${html(f.trigger_date)}" title="${html(year)} 年 ${html(+month)} 月 ${html(+date)} 日" aria-label="${html(f.trigger_date)}">
+              <span>${html(+month)} 月</span><strong>${html(date)}</strong>
+            </time>
+            <div class="event">
+              <div class="event-name"><b>${html(f.event)}</b><span class="tag">${labels[f.status] || ''}</span></div>
+              <div class="event-meta">${f.subject === 'me' ? '我' : 'TA'}<span class="meta-dot">·</span>${day(f.trigger_date)}${fallback}${inferred}</div>
+            </div>
+            <div class="row-controls">
+              <button type="button" class="btn subtle small" data-act="remind" aria-expanded="${!!opened}">${icon('chat')}${openerText}</button>
+              ${closed ? '' : `<button type="button" class="icon-button" data-act="visit" aria-label="标记已回访">${icon('done')}</button>`}
+              <button type="button" class="link" data-act="edit-event">修改</button>
+              <button type="button" class="icon-button remove" data-act="delete-event" aria-label="删除伏笔">${icon('trash')}</button>
+            </div>
+          </div>
+          ${opened ? `<div class="openers">${openers.slice(0,2).map((o,n) => `<div><span>${html(o)}</span>
+            <button type="button" data-act="copy" data-number="${n}" class="link">${icon('copy')}复制</button></div>`).join('')}
+            <button type="button" class="link" data-act="regenerate">${icon('refresh')}重新生成</button></div>` : ''}
+        </li>`;
+      }).join('');
+      $('#memoryCount').hidden = !rows.length;
+      $('#memoryCount').textContent = rows.length;
+      $('#filterSlot').innerHTML = rows.length ? `<label class="filter"><select aria-label="按伏笔状态筛选" id="statusFilter">${Object.entries({all:'全部状态', ...labels}).map(([k,v]) => opt(k,v,filter)).join('')}</select>${icon('down')}</label>` : '';
+      const more = visible.length > 3 ? `<button type="button" class="link more" data-act="more" aria-expanded="${showAll}">${showAll ? '收起' : '另有 ' + (visible.length-3) + ' 条'}${icon('down')}</button>` : '';
+      $('#reminders').innerHTML = visible.length ? '<ul class="rows">' + content + '</ul>' + more :
+        `<div class="empty"><svg aria-hidden="true" class="empty-art"><use href="#empty-book"/></svg>${!state ? '等待连接' : rows.length ? '暂无此类伏笔' : '暂无伏笔'}</div>`;
+    }
+
+    function renderProfile() {
+      $('#legacyButton').hidden = !state?.legacy_available;
+      const p = state?.profile || {};
+      const inactive = state?.inactive_preferences || [];
+      const item = (field, value, index, times) => `<div class="pref-value">
+        <span>${html(value)}${times ? ' <span class="hours">' + html(times) + '</span>' : ''}</span><button type="button" class="icon-button remove" data-act="delete-pref"
+        data-field="${field}" ${index === undefined ? '' : 'data-index="' + index + '"'}
+        aria-label="删除${fields[field]} ${html(value)} ${html(times)}">${icon('close')}</button></div>`;
+      function group(field, name, values) {
+        const override = p.card_override_fields?.includes(field);
+        return `<div class="pref">
+          <dt>${icon(name)}${fields[field]}${override ? `<span class="override" aria-label="已手动载入">${icon('card')}</span>` : ''}</dt>
+          <dd>${values || '<span class="muted">未设置</span>'}</dd></div>`;
+      }
+      const slots = (p.time_slots || []).map((s,i) => item('time_slots', `${shortDate(s.date)} ${day(s.date)}`, i, range(s))).join('');
+      const diet = (p.diet_avoid || []).map((d,i) => item('diet_avoid', '忌' + dietMap[d.tag], i)).join('');
+      $('#profile').innerHTML = `
+        ${inactive.length ? '<div class="notice">已过期或无效 · '+html(inactive.map(k=>fields[k]).join('、'))+
+          ' <button type="button" class="link" data-act="renew">续用 30 天</button></div>' : ''}
+        <dl class="prefs">
+          ${group('time_slots', 'calendar', slots)}
+          ${group('diet_avoid', 'food', diet)}
+          ${group('max_budget', 'wallet', p.max_budget != null ? item('max_budget', '≤ ¥' + p.max_budget.value) : '')}
+          ${group('noise', 'volume', p.noise != null ? item('noise', p.noise.value === 'quiet' ? '安静' : '不限') : '')}
+        </dl>
+        ${p.explicit_any != null ? `<div class="extra">${item('explicit_any', p.explicit_any.value ? '明确表示都行' : '未表示都行')}</div>` : ''}
+        ${p.note ? '<p class="extra">备注：' + html(p.note) + '</p>' : ''}`;
+    }
+    function slotEditor(s = {}) {
+      const key = slotKey(s);
+      const [,from,to] = slotMap[key] || slotMap.eve;
+      return `<div class="slot-row">
+        <input type="date" aria-label="可用日期" name="date" value="${html(s.date)}">
+        <select aria-label="时段" name="slot">${Object.entries(slotMap).map(([k,v]) => opt(k, v[0], key)).join('')}</select>
+        <div class="range">
+          <input type="time" aria-label="开始时间" name="start_time" value="${html(s.start_time || from)}">
+          <span>–</span><input type="time" aria-label="结束时间" name="end_time" value="${html(s.end_time || to)}">
+        </div>
+        <button type="button" class="icon-button remove" data-act="drop-slot" aria-label="移除此时段">${icon('close')}</button>
+        <input type="hidden" name="valid_until" value="${html(s.valid_until)}">
+      </div>`;
+    }
+    function showCard() {
+      const p = state.profile;
+      const current = {time_slots:p.time_slots||[],diet_avoid:(p.diet_avoid||[]).map(d=>d.tag),
+        max_budget:p.max_budget?.value,noise:p.noise?.value,explicit_any:p.explicit_any?.value,note:p.note};
+      $('#accessTitle').innerHTML = icon('card') + '载入偏好';
+      $('#cardHint').textContent = '只更新改动的项目。手动设置优先，可随时恢复自动提取。';
+      $('#formBody').innerHTML = `<div class="form-label">可用时段
+          <button type="button" class="link" data-act="add-slot">${icon('plus')}添加时段</button></div>
+        <div id="slots">${current.time_slots.length ? current.time_slots.map(slotEditor).join('') : slotEditor()}</div>
+        <fieldset><legend>饮食忌口</legend>
+          <div class="checks">${Object.entries(dietMap).map(([k,v]) =>
+            `<label><input type="checkbox" name="diet" value="${k}" ${current.diet_avoid.includes(k) ? 'checked' : ''}>${v}</label>`).join('')}</div>
+        </fieldset>
+        <div class="pair">
+          <label>人均预算上限（元）<input name="max_budget" type="number" step="1" inputmode="numeric" placeholder="1–100000" value="${html(current.max_budget)}"></label>
+          <label>环境偏好<select name="noise">
+            <option value="">未填写</option>${opt('quiet','安静',current.noise)}${opt('any','不限',current.noise)}
+          </select></label>
+        </div>
+        <label>是否明确表示「都行」<select name="explicit_any">
+          <option value="">未填写</option>${opt('true','是，都行',String(current.explicit_any))}${opt('false','否，有偏好',String(current.explicit_any))}
+        </select></label>
+        <label>备注<textarea name="note" rows="2" placeholder="可选">${html(current.note)}</textarea></label>`;
+      const manual = p.card_override_fields || [];
+      $('#formBody').insertAdjacentHTML('beforeend', manual.map(k=>'<button type="button" class="link" data-act="restore-auto" data-field="'+html(k)+'">恢复自动提取 · '+html(fields[k])+'</button>').join(''));
+      cardBefore = formCard();
+      feedback('#access');
+      access.showModal();
+    }
+
+    let cardBefore = {};
+    function formCard() {
+      const form = new FormData($('#accessForm'));
+      const card = {};
+      const slots = $$('.slot-row').filter(row => row.querySelector('[name=date]').value).map(row => {
+        const entry = {};
+        row.querySelectorAll('input,select').forEach(el => { if (el.value) entry[el.name] = el.value; });
+        return entry;
+      });
+      if (slots.length) card.time_slots = slots;
+      const diet = form.getAll('diet');
+      if (diet.length) card.diet_avoid = diet;
+      if (form.get('max_budget') !== '') card.max_budget = Number(form.get('max_budget'));
+      if (form.get('noise')) card.noise = form.get('noise');
+      if (form.get('explicit_any')) card.explicit_any = form.get('explicit_any') === 'true';
+      if (form.get('note')?.trim()) card.note = form.get('note');
+      return card;
+    }
+    $('#accessForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const card = formCard();
+      for (const k of Object.keys(fields)) {
+        if (JSON.stringify(cardBefore[k]) === JSON.stringify(card[k])) delete card[k];
+        else if (card[k] === undefined) card[k] = ['time_slots','diet_avoid'].includes(k) ? [] : null;
+      }
+      if (!Object.keys(card).length) return feedback('#access','还没有修改偏好。');
+      write('profile/' + me, {data:card, panel:'#access', button:$('#saveCard'), loading:'正在载入', success:'偏好已载入'});
+    });
+    access.addEventListener('cancel', e => { if (busy) e.preventDefault(); });
+    access.addEventListener('close', () => {
+      if (access.open) return;
+      $('#formBody').replaceChildren();
+      feedback('#access');
+    });
+
+    async function removePreference(button) {
+      const {field,index} = button.dataset;
+      const value = button.previousElementSibling.textContent;
+      if (!await ask('删除' + fields[field] + '？', '将从偏好中移除「' + value + '」。', '删除', true)) return;
+      // side is required: without it the backend deletes A's card.
+      const data = {kind:'profile', action:'delete', field, side:me};
+      if (index !== undefined) data.index = Number(index);
+      return write('correct', {panel:'#preferences', button, success:'偏好已更新', data});
+    }
+
+    const CATEGORY_NAMES = ['吃', '喝', '玩', '逛'];
+    function selectedCategories() {
+      const picked = $$('input[name=vc]').filter(el => el.checked).map(el => el.value);
+      const extra = $('#venueCustom').value.split(/[、，,;；\s]+/).filter(Boolean);
+      return [...new Set([...picked, ...extra])].slice(0, 6);
+    }
+    $('.venue-categories').addEventListener('input', () => { categoryDraft = true; });
+    function renderVenueCandidates() {
+      // 回显上次选的大方向；正在输入时不覆盖输入框
+      const chosen = state?.venue_categories || [];
+      const extra = chosen.filter(c => !CATEGORY_NAMES.includes(c));
+      if (categoryDraft) return;
+      if (document.activeElement !== $('#venueCustom')) $('#venueCustom').value = extra.join('、');
+      $$('input[name=vc]').forEach(el => { el.checked = chosen.includes(el.value); });
+    }
+
+    function renderDialogue(animate) {
+      const lines = state?.dialogue || [], plan = state?.proposal;
+      if (!room || room.phase === 'waiting') return $('#talk').replaceChildren();
+      renderVenueCandidates();
+      const list = state?.venue_options || [];
+      const choices = list.length ? `<p id="venueCandidates" class="venue-candidates">${icon('pin')}${html(list.join('、'))}</p>` : '';
+      const reason = plan?.ruling_reason || resultMeta?.reason;
+      const source = {
+        rules:'部分或全部轮次使用规则推荐', intersection:'双方授权求交并复核通过', negotiated:'双方军师达成一致', solver:'谈判未达成一致，由代码裁判裁定', ruling:'双方都表态都行，军师直接拍板'
+      }[resultMeta?.source];
+      const status = source ? `<p class="outcome ${resultMeta.source === 'solver' ? 'warning-text' : ''}">${html(source)} · 已完成 ${html(resultMeta.rounds)} 轮</p>` : '';
+      if (!lines.length && !plan) {
+        $('#talk').replaceChildren();
+        return;
+      }
+      const transcript = lines.map((line,i) => {
+        const a = line.side === role;
+        // intervened = the code referee stepped in this round. The reason is private and never sent.
+        const intervention = line.intervened ? '<span class="referee">' + icon('shield') + '裁判介入</span>' : '';
+        return `<li class="speech ${a ? 'left' : 'right'} ${a ? 'mine' : ''}" style="--delay:${i * 480}ms">
+          <div class="avatar" aria-hidden="true">${icon('paw')}</div>
+          <div class="speech-body">
+            <div class="speaker"><b>${a ? '我' : '对'}方军师</b><span>第 ${html(line.round)} 轮</span>${intervention}</div>
+            <div class="bubble">${html(line.line)}</div>
+          </div>
+        </li>`;
+      }).join('');
+      const open = animate || ($('#talk details')?.open ?? true);
+      const shortcut = plan ? `<button type="button" class="link jump" data-act="jump-plan">查看方案书${icon('down')}</button>` : '';
+      $('#talk').innerHTML = `${shortcut}<details ${open ? 'open' : ''}><summary>${icon('down')}谈判记录 · ${lines.length} 轮</summary>${choices}<ol class="transcript ${animate ? 'replay' : ''}">${transcript}</ol>
+        <div class="ruling ${animate ? 'replay' : ''}" style="--delay:${lines.length * 480}ms">
+          ${status}${reason ? '<p><b>裁决理由</b>' + html(reason) + '</p>' : ''}
+        </div></details>`;
+    }
+    const rejectDialog = $('#rejectDialog'), rejectForm = $('#rejectForm');
+    const canStart = () => room?.connected && !room.starting && !room.ready_pending && room.phase === 'waiting' && role === 'a' && room.ready?.a && room.ready?.b && room.peer_online;
+    const canRespond = () => state && room?.connected && room.source !== 'solo' && room.phase === 'confirming' && room.proposal && room.revision >= 1 && !(room.confirm?.a && room.confirm?.b);
+    const currentDraft = () => canRespond() && rejectDialog.dataset.code === room.code && rejectDialog.dataset.revision === String(room.revision);
+    rejectForm.onchange = () => {
+      rejectForm.elements.custom.hidden = rejectForm.elements.reason.value !== '其他原因';
+    };
+    rejectForm.onsubmit = event => {
+      event.preventDefault();
+      const valid = currentDraft();
+      const {reason, custom} = rejectForm.elements;
+      const value = event.submitter?.value === 'skip' ? '' : reason.value === '其他原因' ? custom.value.trim().slice(0,200) : reason.value;
+      rejectDialog.close();
+      rejectForm.reset();
+      if (!valid) return toast('方案已更新，请查看最新方案');
+      renegotiate(value);
+    };
+    function renegotiate(reason = '') {
+      if (!canRespond()) return;
+      return write('reject', {panel:'#negotiation', button:$('#negotiate'), loading:'协商中', progress:'军师协商中',
+        data:{revision:room.revision, reason}});
+    }
+    function renderPlan(pending = false) {
+      if (rejectDialog.open && !currentDraft()) {
+        rejectDialog.close();
+        rejectForm.reset();
+        toast('方案已更新，请查看最新方案');
+      }
+      const negotiating = pending || room?.starting || (room?.phase === 'negotiating' && room.source !== 'solo');
+      const archived = !room && !!state?.last_agreement?.proposal;
+      const p = !negotiating && state?.proposal;
+      const confirm = state?.confirm || {};
+      const both = archived || room?.phase === 'done' || (confirm.a && confirm.b);
+      $('#proposal').hidden = !p && !negotiating;
+      $('#planState').textContent = archived ? '最近确认 · 只读' : room?.starting ? '准备候选' : negotiating ? '协商中' : both ? '双方已确认' : room?.source === 'solo' ? '单边草案 · 仅本机' : p ? `第 ${room.revision} 版` : '';
+      if (!p) {
+        $('#plan').textContent = !negotiating ? '' : room?.reconnecting ? '连接中断，正在重试。可在我的房间里立即重连或退出。'
+          : room?.starting ? '正在准备活动候选，等待中继接受首轮。'
+          : room?.settling ? '正在查找双方授权的共同选项。'
+          : room?.verdict_open ? '双方正在复核精确时间和活动条件。'
+          : '已完成 '+(room?.rounds_completed || 0)+' 轮，公开发言见谈判记录。';
+        return;
+      }
+      const peer = role === 'a' ? 'b' : 'a';
+      const actions = canRespond() ? `<div class="planActions">
+        <button class="btn outline" data-act="reject">反对</button>
+        <button class="btn primary" data-act="confirm" ${confirm[role] ? 'disabled data-unavailable' : ''}>${confirm[role] ? '我方已确认' : '我方确认 →'}</button>
+      </div>` : '';
+      const badges = (p.care_labels || []).map(label =>
+        `<li class="care ${String(label).trimStart().startsWith('⚠') ? 'review' : ''}">${html(label)}</li>`).join('');
+      const when = [p.date,p.weekday,range(p)].filter(Boolean).join(' ');
+      $('#plan').innerHTML = `<p class="planTitle">${html(when)} · ${html(p.venue)}${p.avg_price != null ? ' · ¥'+html(p.avg_price) : ''}</p>
+        <ul class="care-list">${badges}</ul>
+        <div class="planFoot"><span role="status">${archived ? '已于 '+html(state.last_agreement.confirmed_at)+' 双方确认' : both ? '双方已确认 · 约会已敲定' : `我方${confirm[role] ? '已确认' : '待确认'} · 对方${confirm[peer] ? '已确认' : '待确认'}`}</span>${actions}</div>`;
+    }
+    $('#editEventForm').onsubmit = e => {
+      e.preventDefault();
+      const form = e.target;
+      write('correct',{panel:'#editEvent',button:e.submitter,success:'伏笔已修改',
+        data:{kind:'foreshadowing', action:'edit',id:form.dataset.id, event:form.elements.event.value,
+          trigger_date:form.elements.when.value, expected_version:Number(form.dataset.version)},
+        after:()=>{ expanded.delete(form.dataset.id); $('#editEvent').close(); }});
+    };
+    async function eventAction(act, button) {
+      const row = button.closest('[data-row]');
+      const f = state.foreshadowings[Number(row.dataset.row)];
+      const id = f.id;
+      if (act === 'copy') {
+        const text = f.openers[Number(button.dataset.number)];
+        try {
+          await navigator.clipboard.writeText(text);
+          toast('话题已复制');
+        } catch {
+          const range = document.createRange();
+          range.selectNodeContents(button.previousElementSibling);
+          getSelection().removeAllRanges();
+          getSelection().addRange(range);
+          toast('已选中话题，请手动复制');
+        }
+        return;
+      }
+      if (act === 'edit-event') {
+        const form = $('#editEventForm');
+        form.dataset.id=id; form.dataset.version=state.chat_version;
+        form.elements.event.value=f.event;
+        form.elements.when.value=f.trigger_date;
+        $('#eventEvidence').textContent=[f.evidence_time,f.evidence].filter(Boolean).join(' · ');
+        feedback('#editEvent'); $('#editEvent').showModal();
+        return;
+      }
+      if (act === 'visit' || act === 'delete-event') {
+        const deleting = act === 'delete-event';
+        if (deleting && !await ask('删除伏笔？', '删除「' + f.event + '」后，再次抽取也不会恢复。', '删除', true)) return;
+        return write('correct', {data:{kind:'foreshadowing', action:deleting ? 'delete' : 'close', id, expected_version:state.chat_version},
+          button, panel:'#memory', success:deleting ? '伏笔已删除' : '已标记为已回访', after:() => expanded.delete(id)});
+      }
+      if (act === 'remind' && f.openers?.length) {
+        if (expanded.has(id)) expanded.delete(id); else expanded.add(id);
+        renderReminders();
+        $('#reminders [data-row="' + row.dataset.row + '"] [data-act=remind]')?.focus({preventScroll:true});
+        return;
+      }
+      return write('remind/' + encodeURIComponent(id), {button, panel:'#memory', loading:'生成中', after:() => expanded.add(id)});
+    }
+    // ---------- v6.0 设置中心：配置热更新 / 拉模型列表 / 保存设置 ----------
+    const jsonPost = body => ({method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)});
+    const formConfig = () => ({
+      base_url: $('#cfgBase').value.trim(),
+      ...($('#cfgKey').value.trim() ? {api_key:$('#cfgKey').value.trim()} : {}),
+      model: $('#cfgModel').value.trim(), vision_model: $('#cfgVision').value.trim(),
+      proxy: $('#cfgProxy').value.trim()
+    });
+    function fillModelList(ids) {
+      $('#modelList').replaceChildren(...ids.map(id => { const o = document.createElement('option'); o.value = id; return o; }));
+    }
+    // 视觉模型默认预选便宜模型，但只按关键词匹配，不硬编码具体模型名（换网关即失效）
+    function pickCheap(ids, fallback) {
+      return ids.find(id => CHEAP_HINTS.some(h => id.toLowerCase().includes(h))) || fallback || '';
+    }
+    async function settingsAction(act, button) {
+      try {
+        if (act === 'settings') {
+          button.disabled = true;
+          feedback('#settings');
+          const cfg = await request('config');
+          $('#cfgBase').value = cfg.base_url || '';
+          $('#cfgKey').value = '';
+          $('#clearKey').hidden = !cfg.has_api_key;
+          $('#cfgKey').placeholder = cfg.has_api_key ? `已保存（${cfg.api_key_masked}），留空则不修改` : 'sk-…';
+          $('#cfgModel').value = cfg.model || '';
+          $('#cfgVision').value = cfg.vision_model || '';
+          $('#cfgProxy').value = cfg.proxy || '';
+          $('#cfgKeyNote').textContent = cfg.key_protected ? 'API Key 已用 Windows DPAPI 加密保存，仅当前 Windows 用户可解密。'
+            : cfg.has_api_key ? 'API Key 仅保存在本机配置文件（当前环境不支持系统级加密）。' : 'API Key 保存在本机配置文件中。';
+          if (!settings.open) settings.showModal();
+          return;
+        }
+        button.disabled = true;
+        if (act === 'probe') {
+          feedback('#settings','正在测试连接…','progress');
+          const r = await request('config/test',jsonPost(formConfig()));
+          feedback('#settings',r.message || ('连接成功 · '+r.latency_ms+' ms'),r.ok?'ok':'error');
+        } else if (act === 'clear-key') {
+          if (!await ask('清除已保存的 API Key？','清除后需要重新配置模型服务。','清除',true)) return;
+          await request('config', jsonPost({clear_api_key:true}));
+          healthInfo = await request('health');
+          $('#cfgKey').value=''; $('#cfgKey').placeholder='sk-…'; $('#clearKey').hidden=true;
+          $('#cfgKeyNote').textContent='已清除保存的密钥。';
+          renderInput(); lockControls();
+        } else if (act === 'refresh-models') {
+          feedback('#settings', '正在拉取模型列表…', 'progress');
+          const r = await request('models', jsonPost(formConfig()));
+          if (r.models.length) {
+            fillModelList(r.models);
+            if (!$('#cfgModel').value) $('#cfgModel').value = r.models[0];
+            if (!$('#cfgVision').value) $('#cfgVision').value = pickCheap(r.models, $('#cfgModel').value);
+            feedback('#settings', `已获取 ${r.count} 个模型`, 'ok');
+          } else feedback('#settings', r.warning || '没有拉到模型列表，可以直接手动填写模型名');
+        } else if (act === 'save-config') {
+          await request('config', jsonPost(formConfig()));
+          healthInfo = await request('health');
+          settings.close();
+          renderInput();
+          lockControls();
+          toast('设置已保存');
+        }
+      } catch (e) {
+        if (settings.open) feedback('#settings', e.message);
+        else feedback('#intake', e.message);
+      } finally {
+        if (button?.isConnected) button.disabled = false;
+      }
+    }
+
+    // ---------- v6.0 截图导入：控宽不放大 → 长图切片 → 多模态转写 → 预览确认 ----------
+    const SHOT = {maxW: 1200, sliceAt: 2400, sliceH: 1500, overlap: 120, jpeg: 0.85, maxBlocks: 12, batchMP: 3.6};
+    let transcribing = false;
+    function loadImage(file) {
+      return new Promise((resolve, reject) => {
+        const url = URL.createObjectURL(file), img = new Image();
+        img.onload = () => { URL.revokeObjectURL(url); resolve(img); };
+        img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('无法读取这张图片，请换 PNG / JPG 格式')); };
+        img.src = url;
+      });
+    }
+    function sliceImage(img) {
+      // 只缩不放：宽度超过 1200px 才等比缩小（放大只涨 token 不涨清晰度）
+      const scale = Math.min(1, SHOT.maxW / img.naturalWidth);
+      const w = Math.max(1, Math.round(img.naturalWidth * scale)), h = Math.max(1, Math.round(img.naturalHeight * scale));
+      const spans = [];
+      if (h <= SHOT.sliceAt) {
+        spans.push([0, h]);                                           // 中等高度不切碎（每多一块就多一份固定开销）
+      } else {
+        let y = 0;
+        while (y < h) {
+          let end = Math.min(h, y + SHOT.sliceH);
+          if (end < h && h - (end - SHOT.overlap) < 300) end = h;   // 最后一块太碎就并入上一块
+          spans.push([y, end]);
+          if (end >= h) break;
+          y = end - SHOT.overlap;                                     // 相邻两块保留重叠区，防止气泡被腰斩
+        }
+      }
+      return spans.map(([top, bottom]) => {
+        const c = document.createElement('canvas');
+        c.width = w; c.height = bottom - top;
+        const g = c.getContext('2d');
+        g.fillStyle = '#fff'; g.fillRect(0, 0, w, c.height);        // PNG 透明区铺白，避免转 JPEG 变黑
+        g.drawImage(img, 0, top / scale, img.naturalWidth, (bottom - top) / scale, 0, 0, w, c.height);
+        return c;
+      });
+    }
+    const toJpeg = canvas => new Promise(resolve => canvas.toBlob(resolve, 'image/jpeg', SHOT.jpeg));
+    async function importShots(files) {
+      const shots = [...files].filter(f => /^image\//.test(f.type));
+      if (transcribing || busy || syncing || locked() || $('dialog[open]:not(#importBox)')) return;
+      if (!shots.length) return feedback('#intake','请选择聊天截图。');
+      if (healthInfo && !healthInfo.mock_mode && !healthInfo.llm_configured) return feedback('#intake','请先配置视觉模型。');
+      transcribing = true;
+      lockControls();
+      setMascot('think');
+      try {
+        feedback('#intake', `正在处理 ${shots.length} 张图片…`, 'progress');
+        const blocks = [];
+        for (const f of shots) blocks.push(...sliceImage(await loadImage(f)));
+        if (blocks.length > SHOT.maxBlocks) throw new Error(`切片后有 ${blocks.length} 块，一次最多 ${SHOT.maxBlocks} 块，请分两次导入（系统会自动去重合并）`);
+        const mp = blocks.reduce((s, c) => s + c.width * c.height, 0) / 1e6;
+        const batches = Math.max(1, Math.ceil(mp / SHOT.batchMP));
+        feedback('#intake', `共 ${blocks.length} 块切片 · 合计 ${mp.toFixed(1)} MP · 分 ${batches} 批识别中，通常 10–30 秒…`, 'progress');
+        // 图片只在内存里切片、转 base64 发给本地后端，不落盘；实际 token 消耗以后端回显的 usage 为准
+        const fd = new FormData(), meta = [];
+        for (const c of blocks) {
+          fd.append('images', await toJpeg(c), 'slice.jpg');
+          meta.push({w: c.width, h: c.height});
+        }
+        fd.append('meta', JSON.stringify(meta));
+        showPreview(await request('transcribe', {method:'POST', body: fd}));
+        feedback('#intake');
+      } catch (e) {
+        feedback('#intake', e.message);
+      } finally {
+        transcribing = false;
+        setMascot('idle');
+        lockControls();
+      }
+    }
+    function showPreview(data) {
+      $('#pvBody').replaceChildren();
+      previewData = {...data, expected_version:state.chat_version};
+      renderPreview();
+      feedback('#preview');
+      preview.showModal();
+    }
+    function renderPreview() {
+      const listTop = $('.pv-list')?.scrollTop || 0;
+      const d = previewData, existing = state?.messages_count ?? 0;
+      const counts = {explicit:0, carried:0, fallback:0};
+      for (const m of d.messages) {
+        if (Object.hasOwn(counts, m.time_source)) counts[m.time_source]++;
+      }
+      const chatLabel = {private:'私聊', group:'群聊'}[d.chat_type] || '类型未知';
+      const mode = $('#pvBody input[name=pvMode]:checked')?.value || (existing ? '' : 'replace');
+      const chatName = $('#pvName')?.value ?? d.chat_name ?? '';
+      const rows = d.messages.map((m, i) => {
+        const badge = m.time_source === 'fallback' ? '<span class="src fallback">日期为估算</span>'
+          : m.time_source === 'carried' ? '<span class="src">继承时间</span>' : '';
+        const divider = (m.date_text || m.time_text) ? `<div class="divider">${html([m.date_text,m.time_text].filter(Boolean).join(' '))}</div>` : '';
+        return `${divider}<div class="pv-row ${m.is_self ? 'mine' : ''}" data-i="${i}">
+          <div class="pv-bubble">${html(m.content)}</div>
+          <span class="pv-time">${m.is_self ? '我' : 'TA'} · ${html((m.time || '').slice(5,16))}</span>${badge}
+          <button type="button" class="icon-button remove" data-act="pv-drop" aria-label="删除这条消息">${icon('close')}</button>
+        </div>`;
+      }).join('');
+      const usage = d.usage || {};
+      const cost = usage.prompt_tokens ? `<p class="hint">识别用量 · 输入 ${html(usage.prompt_tokens)} / 输出 ${html(usage.completion_tokens)} token${usage.requests > 1 ? `（${html(usage.requests)} 次请求）` : ''}</p>` : '';
+      $('#pvBody').innerHTML = `<p class="hint">${html(chatLabel)} · ${d.messages.length} 条消息　时间明确 ${counts.explicit} / 继承 ${counts.carried} / 估算 ${counts.fallback}</p>`
+        + '<label>会话名称（建议填写联系人）<input id="pvName" maxlength="100" placeholder="例如 小林" value="'+html(chatName)+'"></label>'
+        + (d.stats ? '<p class="hint">文件中 '+html(d.stats.total_in_source)+' 条，近 90 天内保留 '+d.messages.length+' 条。每个会话最多保存最近 200 条。</p>' : '')
+        + warnings(d.warnings || []) + `<div class="pv-list">${rows || '<div class="empty">没有识别到消息</div>'}</div>` + cost
+        + (existing ? `<div class="mode-row"><span>当前 · ${html(state.chat_name||"未命名")} · ${existing} 条</span>
+            <label><input type="radio" name="pvMode" value="append" ${mode === 'append' ? 'checked' : ''}>追加到当前会话并去重</label>
+            <label><input type="radio" name="pvMode" value="replace" ${mode === 'replace' ? 'checked' : ''}>新会话（保留旧会话）</label></div>`
+          : '<input type="hidden" name="pvMode" value="append">');
+      $('.pv-list').scrollTop = listTop;
+      $('#preview [data-act=pv-confirm]').disabled = !d.messages.length;
+    }
+    async function confirmPreview() {
+      if (!previewData || !previewData.messages.length || busy || transcribing || !online) return;
+      const mode = $('#pvBody input[name=pvMode]:checked')?.value || (state.messages_count ? '' : 'replace');
+      if (!mode) return feedback('#preview','请选择追加到当前会话，或新建一个会话。');
+
+      const body = {
+        messages: previewData.messages.map(m => ({time: m.time, content: m.content, is_self: m.is_self, time_source: m.time_source})),
+        mode, chat_name:$('#pvName').value.trim(), expected_version:previewData.expected_version,
+        source: previewData.source, chat_type: previewData.chat_type,
+      };
+      const draft = previewData;
+      const confirmButton = $('#preview [data-act=pv-confirm]');
+      confirmButton.disabled = true;
+      try {
+        const info=await request('import_structured?preview=true', jsonPost(body));
+        if (!preview.open || draft !== previewData) return;
+        const s=info.stats, original=previewData.stats;
+        const old=s.dropped_older_than_window+(original?.dropped_older_than_window||0);
+        const archived=mode==='replace' && info.existing ? '当前 '+info.existing+' 条消息会存入历史会话。' : '';
+        const affected=info.removed ? '追加后有 '+info.removed+' 条旧消息将超出保留范围。' : '';
+        const summary='新增 '+s.added+' 条，重复 '+s.deduped+' 条，过期 '+old+' 条，最终保留 '+s.kept+' 条。'+archived+affected;
+        if (!await ask(mode==='append' ? '追加到当前会话？' : '导入新会话？',summary,'确认导入')) return;
+      } catch(e) { return feedback('#preview',e.message); }
+      finally {confirmButton.disabled=false;}
+      if (!preview.open || draft !== previewData) return;
+      return write('import_structured', {data: body, panel:'#preview', button:confirmButton, loading:'正在入库',
+        success:'导入成功', after: () => { preview.close(); reportOpen = showAll = false; report = resultMeta = null; filter = 'all'; expanded.clear(); }});
+    }
+    async function submitPaste() {
+      const text = $('#pasteArea').value.trim();
+      if (!text) return feedback('#pasteText', '请先粘贴聊天文本');
+      const button = $('#pasteSubmit');
+      if (transcribing) return;
+      transcribing = true;
+      lockControls();
+      setMascot('think');
+      button.disabled = true;
+      feedback('#pasteText', '识别中…', 'progress');
+      try {
+        const r = await request('transcribe', jsonPost({text}));
+        if (pasteText.open) { pasteText.close(); showPreview(r); }
+      } catch (e) {
+        if (pasteText.open) feedback('#pasteText', e.message);
+      } finally {
+        button.disabled = false;
+        transcribing = false;
+        setMascot('idle');
+        lockControls();
+      }
+    }
+    shotFile.addEventListener('change', () => {
+      const files = [...shotFile.files];
+      shotFile.value = '';
+      if (!files.length || !online || !state || locked()) return;
+      if (!$('#importBox').open) $('#importBox').showModal();
+      importShots(files);
+    });
+    // Ctrl+V 贴图：焦点不在输入框时，剪贴板里的图片直接走截图流程
+    document.addEventListener('paste', e => {
+      if (fileOpen || locked() || busy || transcribing || !online || !state || $('dialog[open]:not(#importBox)') || e.target.closest?.('textarea, input')) return;
+      const files = [...(e.clipboardData?.items || [])].filter(it => it.kind === 'file' && it.type.startsWith('image/')).map(it => it.getAsFile()).filter(Boolean);
+      if (!files.length) return;
+      e.preventDefault();
+      if (!$('#importBox').open) $('#importBox').showModal();
+      importShots(files);
+    });
+    // 拖拽图片到导入面板
+    const intake = $('#intake');
+    intake.addEventListener('dragover', e => { if ([...e.dataTransfer.types].includes('Files')) { e.preventDefault(); intake.classList.add('dragging'); } });
+    intake.addEventListener('dragleave', () => intake.classList.remove('dragging'));
+    intake.addEventListener('drop', e => {
+      e.preventDefault(); intake.classList.remove('dragging');
+      if (!busy && online && state) importShots([...e.dataTransfer.files]);
+    });
+    $('#settingsForm').addEventListener('submit', e => { e.preventDefault(); settingsAction('save-config', $('#settings [data-act=save-config]')); });
+    $('#pasteForm').addEventListener('submit', e => { e.preventDefault(); submitPaste(); });
+    $('#previewForm').addEventListener('submit', e => e.preventDefault());
+    for (const [dialog, panel] of [[settings, '#settings'], [pasteText, '#pasteText'], [preview, '#preview']]) {
+      dialog.addEventListener('close', () => {
+        if (dialog.open) return;
+        feedback(panel);
+        if (dialog === preview) { previewData = null; $('#pvBody').replaceChildren(); }
+        if (dialog === pasteText) $('#pasteArea').value = '';
+        if (dialog === settings) $('#cfgKey').value = '';
+        flushDue();
+      });
+    }
+    file.addEventListener('change', async () => {
+      const raw = file.files[0];
+      file.value = '';
+      if (!raw) return;
+      if (locked() || busy || transcribing) return;
+      transcribing = true; lockControls();
+      try {
+        const preview = await request('import?preview=true',{method:'POST',body:await raw.arrayBuffer()});
+        feedback('#intake'); showPreview(preview);
+      } catch(e) { feedback('#intake',e.message); }
+      finally { transcribing=false;lockControls(); }
+    });
+    $('#reconnect').addEventListener('click', () => connect(true));
+    document.addEventListener('change', e => {
+      const el = e.target;
+      if (el.id === 'statusFilter') {
+        filter = el.value;
+        showAll = false;
+        renderReminders();
+        $('#statusFilter').focus({preventScroll:true});
+      }
+      if (el.name === 'slot') {
+        const [,start,end] = slotMap[el.value];
+        el.closest('.slot-row').querySelector('[name=start_time]').value = start;
+        el.closest('.slot-row').querySelector('[name=end_time]').value = end;
+      }
+      if (el.name === 'date') el.closest('.slot-row').querySelector('[name=valid_until]').value = '';
+    });
+    document.addEventListener('click', async event => {
+      const button = event.target.closest('button');
+      if (!button || button.disabled || busy) return;
+      const act = button.dataset.act;
+      if (act === 'dismiss') return access.close();
+      if (act === 'closeBox') return button.closest('dialog').close();
+      if (!act || !state || syncing || !online) return;
+      if (transcribing && act !== 'dismiss-paste') return;
+      if (fileOpen && !['copyTopic','topic','copy'].includes(act)) return toast('静态预览，请启动客户端使用此功能');
+      if (button.closest('[data-row]')) return eventAction(act, button);
+      switch (act) {
+        case 'imports': return $('#importBox').showModal();
+        case 'invite': feedback('#rooms'); return $('#rooms').showModal();
+        case 'reconnect-room': return write('room/reconnect',{panel:'#rooms',button,data:{}});
+        case 'create': case 'join': case 'ready': case 'leave': case 'fallback': return roomAction(act,button);
+        case 'copyInvite': return copyValue($('#secret'));
+        case 'copyTopic': return copyValue($('#topic'));
+        case 'topic':
+          if (dueEvent()?.openers?.length > 1) { topicIndex++; return showTopic(); }
+          if (dueEvent()) return write('remind/'+encodeURIComponent(dueEvent().id),{panel:'#care',button});
+          break;
+        case 'settings': case 'refresh-models': case 'save-config': case 'probe': case 'clear-key':
+          await settingsAction(act, button); break;
+        case 'dismiss-settings': settings.close(); break;
+        case 'paste':
+          feedback('#pasteText');
+          $('#pasteHint').hidden = !!healthInfo?.mock_mode;
+          $('#pasteArea').value = '';
+          pasteText.showModal();
+          break;
+        case 'dismiss-paste': pasteText.close(); break;
+        case 'shot': shotFile.click(); break;
+        case 'pv-flip': previewData?.messages.forEach(m => { m.is_self = !m.is_self; }); renderPreview(); break;
+        case 'pv-drop': {
+          const i = Number(button.closest('.pv-row')?.dataset.i);
+          if (previewData && i >= 0) { previewData.messages.splice(i, 1); renderPreview(); }
+          break;
+        }
+        case 'dismiss-preview': preview.close(); break;
+        case 'pv-confirm': await confirmPreview(); break;
+        case 'import':
+          file.click();
+          break;
+        case 'more':
+          showAll = !showAll;
+          renderReminders();
+          $('#reminders [data-act=more]')?.focus({preventScroll:true});
+          break;
+        case 'stats':
+          reportOpen = !reportOpen;
+          renderInput();
+          lockControls();
+          $('[data-act=stats]').focus({preventScroll:true});
+          break;
+        case 'extract':
+          if ((state.foreshadowings.length || Object.values(state.profile).some(v => v?.source === 'extract') ||
+              [...state.profile.time_slots, ...state.profile.diet_avoid].some(v => v.source === 'extract')) &&
+              !await ask('重新抽取记忆？','手动载入的偏好不会被覆盖，其余会重新提取。已删除的伏笔不会恢复。','开始抽取')) return;
+          await write('extract', {panel:'#intake', button, loading:'抽取中', progress:'正在抽取记忆',
+            after:result => { report = result.stats; reportOpen = showAll = false; filter = 'all'; expanded.clear(); }});
+          break;
+        case 'legacy': {
+          const dlg=$('#legacyBox');
+          try {
+            const {values:old,current}=await request('legacy-profile');
+            $('#legacyFields').innerHTML=Object.entries(old).map(([k,txt])=>'<label><input type="checkbox" name="oldField" value="'+html(k)+'">'+html(fields[k])+' · 旧卡 '+html(txt)+'<br>当前 '+html(current[k] || '未填写')+'</label>').join('');
+            feedback('#legacyBox'); dlg.showModal();
+          } catch(e) {feedback('#preferences',e.message);}
+          break;
+        }
+        case 'migrate': {
+          const chosen=$$('input[name=oldField]:checked').map(el=>el.value);
+          if (!chosen.length) return feedback('#legacyBox','请先勾选要迁入的项目。');
+          return write('profile/migrate-legacy',{panel:'#legacyBox',button,data:{fields:chosen},success:'已迁入所选偏好',after:()=>$('#legacyBox').close()});
+        }
+        case 'renew': {
+          const p=state.profile, data={};
+          for (const k of state.inactive_preferences || [])
+            data[k]=k==='diet_avoid' ? p[k].map(x=>x.tag) : p[k].value;
+          if (!await ask('续用这些偏好？','将已过期的 '+Object.keys(data).map(k=>fields[k]).join('、')+' 设为手动偏好，有效期 30 天。','确认续用')) return;
+          return write('profile/a',{panel:'#preferences',button,data,success:'偏好已续用'});
+        }
+        case 'restore-auto':
+          return write('profile/restore-auto',{panel:'#access',button,data:{fields:[button.dataset.field]},success:'已恢复自动提取'});
+        case 'clear-events':
+          if (!await ask('清空当前会话的伏笔？','将移除「'+(state.chat_name||'当前会话')+'」的全部 '+state.foreshadowings.length+' 条伏笔及话题，保留聊天记录、其他会话和本机备份。','清空伏笔',true)) return;
+          return write('chat/clear-events',{panel:'#intake',button,data:{chat_id:state.chat_id,expected_version:state.chat_version},success:'已清空当前会话的伏笔',after:()=>expanded.clear()});
+        case 'switch-chat':
+          return write('chat/switch',{panel:'#intake',button,data:{chat_id:$('#pastChat').value},success:'已切换会话',
+            after:()=>{filter='all'; expanded.clear(); report=null; reportOpen=showAll=false;topicIndex=0;}});
+        case 'card': showCard(); break;
+        case 'add-slot':
+          $('#slots').insertAdjacentHTML('beforeend',slotEditor());
+          $('#slots .slot-row:last-child input').focus();
+          break;
+        case 'drop-slot': button.closest('.slot-row').remove(); break;
+        case 'delete-pref': await removePreference(button); break;
+        case 'negotiate':
+          if (canRespond()) return renegotiate();
+          if (!canStart()) return;
+          if (!healthInfo?.llm_configured && !healthInfo?.mock_mode &&
+              !await ask('使用规则推荐？','本机尚未配置模型，将按现有活动清单和偏好推荐。可取消后前往设置配置模型。','继续使用规则')) return;
+          if (!canStart()) return;
+          // 只提交大方向；具体候选由军师推荐。一个都不选则用内置场地清单
+          await write('negotiate', {panel:'#negotiation', button, loading:'协商中', progress:'军师协商中',
+            data:{mode:'relay', categories: selectedCategories()}});
+          break;
+        case 'reject':
+          if (!canRespond()) return;
+          rejectForm.reset();
+          rejectForm.elements.custom.hidden = true;
+          rejectDialog.dataset.code = room.code;
+          rejectDialog.dataset.revision = room.revision;
+          rejectDialog.showModal();
+          break;
+        case 'jump-plan':
+          $('#proposal').focus({preventScroll:true});
+          $('#proposal').scrollIntoView({block:'nearest'});
+          break;
+        case 'confirm':
+          if (canRespond() && !room.confirm?.[role])
+            await write('confirm', {panel:'#proposal', button, data:{side:role,revision:room.revision}});
+          break;
+      }
+    });
+    async function copyValue(el) {
+      try { await navigator.clipboard.writeText(el.value || el.textContent); toast('已复制'); }
+      catch { if (el.select) el.select(); else getSelection().selectAllChildren(el); toast('已选中，请手动复制'); }
+    }
+    const dueEvent = () => state?.foreshadowings?.find(f => f.status === 'due');
+    function showTopic() {
+      const f = dueEvent(), lines = f?.openers || [];
+      $('#topic').textContent = lines[topicIndex % lines.length] || f?.event || '暂无到期伏笔。导入聊天记录并抽取记忆后，可在这里查看到期关怀。';
+      $('#nextTopic').textContent = lines.length ? '换个话题' : '生成话题';
+      $('#nextTopic').toggleAttribute('data-unavailable', !f);
+      $('[data-act=copyTopic]').toggleAttribute('data-unavailable', !lines.length);
+    }
+    function applyRoom() {
+      state.foreshadowings ??= [];
+      if (!room || room.phase === 'waiting') {
+        Object.assign(state,{dialogue:[],proposal:!room ? state.last_agreement?.proposal : null,confirm:{}});
+        resultMeta = null;
+        return;
+      }
+      const {dialogue,proposal,confirm,source,rounds_completed} = room;
+      Object.assign(state,{dialogue,proposal,confirm,venue_options:[],venue_categories:[]});
+      resultMeta = {source,rounds:rounds_completed};
+    }
+    const phases = {waiting:'等待就绪',negotiating:'协商中',confirming:'待确认',done:'双方已确认',expired:'已过期',aborted:'已结束',no_agreement:'未达成一致'};
+    function showRoom() {
+      const waiting = room?.phase === 'waiting', ready = room?.ready || {};
+      const startButton = $('#negotiate');
+      const phase = room?.phase;
+      const label = room?.starting ? '准备候选' : room?.reconnecting ? '正在重连' :
+        waiting && role === 'b' ? (ready.b ? '等待房主发起' : '请先就绪') :
+        {negotiating:'协商中', confirming:'重新谈判', done:'谈判完成'}[phase] || '开始谈判';
+      startButton.innerHTML = icon(phase === 'confirming' ? 'refresh' : phase === 'negotiating' ? 'loading' : phase === 'done' ? 'check' : 'play') + label;
+      startButton.toggleAttribute('data-unavailable', !(canStart() || canRespond()));
+      $('#tip').textContent = locked() ? '本轮偏好已锁定' : state?.profile?.updated_at ? '偏好已保存' : '告诉我你的偏好吧';
+      $('#lobby').hidden = !!room;
+      if (!room || role !== 'a' || !waiting) $('#secret').value = '';
+      $('#members').hidden = !room;
+      $('#share').hidden = !$('#secret').value || role !== 'a' || !waiting;
+      const status = room?.reconnecting ? '连接中断，正在重试' : room?.starting ? '正在准备候选' :
+        room?.settling ? '正在求交' : room?.verdict_open && room.phase==='negotiating' ? '双方复核中' : phases[phase];
+      const help = waiting && !ready[role] ? '打开「我的房间」就绪' : waiting && role === 'b' ? '等待房主发起' :
+        waiting && !ready.b ? '等待对方就绪' : '';
+      $('#roomLine').textContent = $('#roomInfo').textContent = room ?
+        [room.code,status,room.connected ? (room.peer_online?'对方在线':'对方离线') : '',
+         waiting && !room.starting && !room.reconnecting ? help : room.terminal_reason,
+         room.error, room.rules_used ? '含规则推荐' : ''].filter(Boolean).join(' · ') :
+         '点击「邀请 TA」创建或加入房间，双方就绪后由房主发起。';
+      $('[data-act=reconnect-room]').hidden = !(room?.reconnecting || room?.error);
+      $('.negotiate-bar').hidden = !waiting || role === 'b';
+      const btn = $('[data-act=ready]');
+      btn.hidden = !waiting;
+      btn.toggleAttribute('data-unavailable', !room?.connected || !!room?.starting || !!room?.ready_pending);
+      btn.textContent = ready[role] ? '取消就绪' : '我已就绪';
+      $('#fallback').hidden = !room || !['waiting','negotiating'].includes(room.phase);
+      $('[data-act=fallback]').textContent = room?.fallback_armed ? '求交已就绪' : room?.fallback_optin?.[role] ? '撤回授权' : '授权求交';
+      $('[data-act=fallback]').toggleAttribute('data-unavailable', !room?.connected || !!room?.fallback_armed);
+      $('#stageReferee').textContent = room?.rules_used ? '规则推荐' : state?.dialogue?.some(d=>d.intervened) || resultMeta?.source === 'solver' ? '裁判介入' : room?.phase === 'negotiating' ? `第 ${room.rounds_completed || 0} 轮` : healthInfo?.llm_configured ? '军师协商' : '规则推荐';
+      $('#stageCompliance').textContent = room?.source === 'solo' ? '单边草案' : room ? phases[room.phase] : state?.proposal ? '已生成方案' : '待发起';
+      $('#stageCompliance').classList.toggle('is-pass',!!state?.proposal && room?.source !== 'solo');
+    }
+    $('#hostType').onchange = () => {
+      $('#hostAddress').value = '';
+      $('#hostAddress').placeholder = $('#hostType').value === 'lan' ? '本机 IPv4（留空自动选择）' : 'https:// 中继地址';
+    };
+    $('#rooms').addEventListener('close',()=>{ $('#token').value=''; });
+    async function roomAction(act,button) {
+      const beforeConsent = room?.code+'-'+room?.revision;
+      if (act==='fallback' && !room.fallback_optin?.[role] &&
+          !await ask('授权中继查找共同选项？','仅在双方授权且普通协商失败时，中继会收到本轮可接受的活动、精确起止时间和是否都行。对方只看到提交状态和共同提案。双方均授权前可撤回，之后锁定至本版结束。不授权也能继续普通协商。','我同意')) return;
+      if (act==='fallback' && beforeConsent!==room?.code+'-'+room?.revision) return feedback('#rooms','方案已更新，请重新核对授权。');
+      const address = $('#hostAddress').value.trim();
+      const payload = {create:$('#hostType').value === 'lan' ? {host_lan:true,lan_ip:address} : {relay_url:address},join:{invite_token:$('#token').value.trim()},ready:{ready:!room?.ready?.[role]},fallback:{enabled:!room?.fallback_optin?.[role],disclosed:true}};
+      await write('room/'+(act==='fallback'?'fallback_optin':act),{data:payload[act],panel:'#rooms',button,after:r=>{
+        if (['create','join','leave'].includes(act)) {
+          $('#secret').value = r.invite_token || '';
+          $('#token').value = $('#venueCustom').value = '';
+          report = null; categoryDraft = false; expanded.clear(); filter = 'all';
+          if (!room) resultMeta = null;
+        }
+        if (act==='leave'||act==='join'||act==='ready') $('#rooms').close();
+      }});
+    }
+    if (!fileOpen) setInterval(async () => {
+      if (!room || refreshing || busy || syncing || !online || !state || transcribing) return;
+      const version = generation;
+      refreshing = true;
+      try {
+        const next = await request('room/state',{signal:controller.signal});
+        if (generation !== version || busy) return;
+        if (!next || next.role !== role || next.code !== room.code) return connect(true);
+        if (JSON.stringify(next) === JSON.stringify(room)) return;
+        room = next; applyRoom(); renderDialogue(false); renderPlan();
+        showRoom(); lockControls();
+      } catch (e) {
+        if (version === generation && !busy) { online=false; connectionIssue('房间状态同步中断，请重新连接。'); lockControls(); }
+      } finally { refreshing = false; }
+    },1000);
+    connect(true);
+  })();
+  </script>
+</body>
+</html>

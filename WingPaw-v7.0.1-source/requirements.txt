@@ -1,0 +1,12 @@
+# 运行时依赖（单文件版已内置运行依赖，用户机无需安装 Python）
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2.7
+httpx>=0.27
+python-multipart>=0.0.9   # /api/transcribe 接收截图切片（multipart/form-data）必需
+pywebview>=5.0            # 桌面窗口；Windows 下自动带 pythonnet，走系统自带 Edge WebView2
+websockets>=13.1          # v7.0 跨端互联：客户端房间 WS 协程 + 中继/内嵌 LAN 中继的 uvicorn WS 协议（auto→sansio）
+
+# 仅构建机需要（不随运行时分发）：
+#   pyinstaller>=6.0
+#   打包：pyinstaller --noconfirm build_onefile.spec -- --clean-profile
